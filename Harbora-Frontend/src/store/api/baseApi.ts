@@ -4,7 +4,7 @@ import type { RootState } from '../store';
 export const baseApi = createApi({
   reducerPath: 'api',
   baseQuery: fetchBaseQuery({
-    baseUrl: process.env.NEXT_PUBLIC_API_URL || 'https://silvexon.online/api',
+    baseUrl: process.env.NEXT_PUBLIC_API_URL || 'https://harbora.online/api',
     prepareHeaders: (headers, { getState }) => {
       let token = (getState() as RootState).auth?.token;
 
@@ -19,15 +19,7 @@ export const baseApi = createApi({
       return headers;
     },
   }),
-  tagTypes: [
-    'Product',
-    'Cart',
-    'Order',
-    'User',
-    'Inventory',
-    'Wishlist',
-    'Notification',
-  ],
+  tagTypes: ['Product', 'Cart', 'Order', 'User', 'Inventory', 'Wishlist', 'Notification'],
   endpoints: () => ({}),
 });
 

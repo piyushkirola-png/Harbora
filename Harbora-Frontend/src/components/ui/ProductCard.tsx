@@ -89,7 +89,7 @@ const ProductCard = ({
       <div className="group relative overflow-hidden rounded-3xl border border-border bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
         {/* Discount Badge */}
         {discount > 0 && (
-          <span className="absolute left-3 top-3 z-20 rounded-md bg-[#E63946] px-2.5 py-0.5 text-[11px] font-bold text-white shadow-sm">
+          <span className="absolute left-3 top-3 z-20 rounded-md bg-[#2C1A60] px-2.5 py-0.5 text-[11px] font-bold text-white shadow-sm">
             {discount}% OFF
           </span>
         )}
@@ -114,7 +114,7 @@ const ProductCard = ({
             <Icon
               name="HeartIcon"
               size={16}
-              className={isInWishlist ? 'text-red-500 fill-red-500' : 'text-[#1A1A2E]'}
+              className={isInWishlist ? 'text-red-500 fill-red-500' : 'text-[#2C1A60]'}
             />
           </button>
 
@@ -133,8 +133,8 @@ const ProductCard = ({
                   }}
                   className={`px-2 py-1 text-xs font-medium border transition-colors ${
                     selectedSize === size
-                      ? 'border-[#E63946] bg-[#E63946] text-white'
-                      : 'border-gray-300 bg-white text-gray-700 hover:border-[#E63946]'
+                      ? 'border-[#2C1A60] bg-[#2C1A60] text-white'
+                      : 'border-gray-300 bg-white text-gray-700 hover:border-[#2C1A60]'
                   }`}
                 >
                   {size}
@@ -147,12 +147,12 @@ const ProductCard = ({
         {/* Content */}
         <div className="p-4">
           {brand && (
-            <p className="text-[11px] uppercase tracking-wider text-[#E63946] font-bold mb-1">
+            <p className="text-[11px] uppercase tracking-wider text-[#2C1A60] font-bold mb-1">
               {brand}
             </p>
           )}
 
-          <h3 className="mb-1 line-clamp-2 text-sm sm:text-base font-semibold text-foreground group-hover:text-[#E63946] transition-colors leading-snug">
+          <h3 className="mb-1 line-clamp-2 text-sm sm:text-base font-semibold text-foreground group-hover:text-primary-foreground transition-colors leading-snug">
             {name}
           </h3>
 
@@ -177,7 +177,7 @@ const ProductCard = ({
           </div>
 
           {packingStandard && (
-            <p className="mb-1 text-[11px] font-medium text-[#E63946]">Pack of {packingStandard}</p>
+            <p className="mb-1 text-[11px] font-medium text-[#2C1A60]">Pack of {packingStandard}</p>
           )}
 
           {/* Price - SWAPPED as requested */}

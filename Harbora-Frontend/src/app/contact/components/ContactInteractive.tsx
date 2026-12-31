@@ -42,14 +42,14 @@ const ContactInteractive = () => {
   return (
     <div className="w-full bg-[#FAFAFA]">
       {/* Hero Section */}
-      <div className="bg-gradient-to-r from-[#1A1A2E]/5 via-[#E63946]/10 to-[#FAFAFA] py-8 sm:py-10">
+      <div className="bg-gradient-to-r from-[#2C1A60]/5 via-[#2C1A60]/10 to-[#FAFAFA] py-8 sm:py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="text-center">
-            <h1 className="font-heading text-3xl font-bold text-[#1A1A2E] sm:text-4xl lg:text-5xl">
+            <h1 className="font-heading text-3xl font-bold text-[#2C1A60] sm:text-4xl lg:text-5xl">
               Get in Touch
             </h1>
-            <p className="mt-4 text-lg text-[#7A7A7A]">Premium Fashion Clothing</p>
-            <p className="mt-2 text-base text-[#7A7A7A] max-w-2xl mx-auto">
+            <p className="mt-4 text-lg text-[#6B6B6B]">Premium Fashion Clothing</p>
+            <p className="mt-2 text-base text-[#6B6B6B] max-w-2xl mx-auto">
               Have a question about our clothing collection, need help with an order, or looking for
               something special? We'd love to hear from you.
             </p>
@@ -63,40 +63,40 @@ const ContactInteractive = () => {
           {/* Contact Information Cards */}
           <div className="space-y-4 lg:col-span-1">
             {/* Phone */}
-            <div className="rounded-lg border border-[#E8E4E0] bg-white p-4 shadow-sm transition-smooth hover:shadow-md">
-              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#E63946]/10">
-                <Icon name="PhoneIcon" size={24} className="text-[#E63946]" />
+            <div className="rounded-lg border border-[#E5E5E5] bg-white p-4 shadow-sm transition-smooth hover:shadow-md">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#2C1A60]/10">
+                <Icon name="PhoneIcon" size={24} className="text-[#2C1A60]" />
               </div>
-              <h3 className="mb-2 font-semibold text-[#1A1A2E]">Call Us</h3>
-              <p className="text-sm text-[#7A7A7A] mb-2">Mon-Sat: 10 AM - 7 PM</p>
-              <a href="tel:+919205195112" className="text-[#E63946] hover:underline font-medium">
+              <h3 className="mb-2 font-semibold text-[#2C1A60]">Call Us</h3>
+              <p className="text-sm text-[#6B6B6B] mb-2">Mon-Sat: 10 AM - 7 PM</p>
+              <a href="tel:+919205195112" className="text-[#2C1A60] hover:underline font-medium">
                 +91-9205195112
               </a>
             </div>
 
             {/* Email */}
-            <div className="rounded-lg border border-[#E8E4E0] bg-white p-4 shadow-sm transition-smooth hover:shadow-md">
-              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#E63946]/10">
-                <Icon name="EnvelopeIcon" size={24} className="text-[#E63946]" />
+            <div className="rounded-lg border border-[#E5E5E5] bg-white p-4 shadow-sm transition-smooth hover:shadow-md">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#2C1A60]/10">
+                <Icon name="EnvelopeIcon" size={24} className="text-[#2C1A60]" />
               </div>
-              <h3 className="mb-2 font-semibold text-[#1A1A2E]">Email Us</h3>
-              <p className="text-sm text-[#7A7A7A] mb-2">We'll respond within 24 hours</p>
+              <h3 className="mb-2 font-semibold text-[#2C1A60]">Email Us</h3>
+              <p className="text-sm text-[#6B6B6B] mb-2">We'll respond within 24 hours</p>
               <a
-                href="mailto:Info@silvexon.online"
-                className="text-[#E63946] hover:underline font-medium"
+                href="mailto:info@harbora.online"
+                className="text-[#2C1A60] hover:underline font-medium"
               >
-                Info@silvexon.online
+                info@harbora.online
               </a>
             </div>
 
             {/* Location */}
-            <div className="rounded-lg border border-[#E8E4E0] bg-white p-4 shadow-sm transition-smooth hover:shadow-md">
-              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#E63946]/10">
-                <Icon name="MapPinIcon" size={24} className="text-[#E63946]" />
+            <div className="rounded-lg border border-[#E5E5E5] bg-white p-4 shadow-sm transition-smooth hover:shadow-md">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#2C1A60]/10">
+                <Icon name="MapPinIcon" size={24} className="text-[#2C1A60]" />
               </div>
-              <h3 className="mb-2 font-semibold text-[#1A1A2E]">Visit Us</h3>
-              <p className="text-sm text-[#7A7A7A]">
-                SILVEXON PRIVATE LIMITED
+              <h3 className="mb-2 font-semibold text-[#2C1A60]">Visit Us</h3>
+              <p className="text-sm text-[#6B6B6B]">
+                HARBORA PRIVATE LIMITED
                 <br />
                 Shop no. 3 DDA MARKET CSC
                 <br />
@@ -105,20 +105,20 @@ const ContactInteractive = () => {
             </div>
 
             {/* Company Info Card */}
-            <div className="rounded-lg border border-[#E8E4E0] bg-white p-4 shadow-sm">
-              <h3 className="mb-4 font-semibold text-[#1A1A2E]">Company Info</h3>
+            <div className="rounded-lg border border-[#E5E5E5] bg-white p-4 shadow-sm">
+              <h3 className="mb-4 font-semibold text-[#2C1A60]">Company Info</h3>
               <div className="space-y-3 text-sm">
                 <div>
-                  <p className="text-[#7A7A7A]">Managed By</p>
-                  <p className="font-semibold text-[#1A1A2E]">SILVEXON PRIVATE LIMITED</p>
+                  <p className="text-[#6B6B6B]">Managed By</p>
+                  <p className="font-semibold text-[#2C1A60]">HARBORA PRIVATE LIMITED</p>
                 </div>
                 <div>
-                  <p className="text-[#7A7A7A]">Founded</p>
-                  <p className="font-semibold text-[#1A1A2E]">16 June 2026</p>
+                  <p className="text-[#6B6B6B]">Founded</p>
+                  <p className="font-semibold text-[#2C1A60]">16 June 2026</p>
                 </div>
                 <div>
-                  <p className="text-[#7A7A7A]">Constitution</p>
-                  <p className="font-semibold text-[#1A1A2E]">Private Limited Company</p>
+                  <p className="text-[#6B6B6B]">Constitution</p>
+                  <p className="font-semibold text-[#2C1A60]">Private Limited Company</p>
                 </div>
               </div>
             </div>
@@ -126,8 +126,8 @@ const ContactInteractive = () => {
 
           {/* Contact Form */}
           <div className="lg:col-span-2">
-            <div className="rounded-lg border border-[#E8E4E0] bg-white p-4 shadow-sm sm:p-6">
-              <h2 className="mb-4 font-heading text-2xl font-semibold text-[#1A1A2E]">
+            <div className="rounded-lg border border-[#E5E5E5] bg-white p-4 shadow-sm sm:p-6">
+              <h2 className="mb-4 font-heading text-2xl font-semibold text-[#2C1A60]">
                 Send us a Message
               </h2>
 
@@ -156,7 +156,7 @@ const ContactInteractive = () => {
                 <div className="grid gap-4 sm:grid-cols-2">
                   {/* Name */}
                   <div>
-                    <label htmlFor="name" className="mb-2 block text-sm font-medium text-[#1A1A2E]">
+                    <label htmlFor="name" className="mb-2 block text-sm font-medium text-[#2C1A60]">
                       Full Name <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -166,7 +166,7 @@ const ContactInteractive = () => {
                       value={formData.name}
                       onChange={handleChange}
                       required
-                      className="w-full rounded-md border border-[#E8E4E0] bg-[#FAFAFA] px-4 py-2.5 text-[#1A1A2E] placeholder:text-[#7A7A7A] focus:outline-none focus:ring-2 focus:ring-[#E63946]"
+                      className="w-full rounded-md border border-[#E5E5E5] bg-[#FAFAFA] px-4 py-2.5 text-[#2C1A60] placeholder:text-[#6B6B6B] focus:outline-none focus:ring-2 focus:ring-[#2C1A60]"
                       placeholder="John Doe"
                     />
                   </div>
@@ -175,7 +175,7 @@ const ContactInteractive = () => {
                   <div>
                     <label
                       htmlFor="email"
-                      className="mb-2 block text-sm font-medium text-[#1A1A2E]"
+                      className="mb-2 block text-sm font-medium text-[#2C1A60]"
                     >
                       Email Address <span className="text-red-500">*</span>
                     </label>
@@ -186,7 +186,7 @@ const ContactInteractive = () => {
                       value={formData.email}
                       onChange={handleChange}
                       required
-                      className="w-full rounded-md border border-[#E8E4E0] bg-[#FAFAFA] px-4 py-2.5 text-[#1A1A2E] placeholder:text-[#7A7A7A] focus:outline-none focus:ring-2 focus:ring-[#E63946]"
+                      className="w-full rounded-md border border-[#E5E5E5] bg-[#FAFAFA] px-4 py-2.5 text-[#2C1A60] placeholder:text-[#6B6B6B] focus:outline-none focus:ring-2 focus:ring-[#2C1A60]"
                       placeholder="john@example.com"
                     />
                   </div>
@@ -197,7 +197,7 @@ const ContactInteractive = () => {
                   <div>
                     <label
                       htmlFor="phone"
-                      className="mb-2 block text-sm font-medium text-[#1A1A2E]"
+                      className="mb-2 block text-sm font-medium text-[#2C1A60]"
                     >
                       Phone Number <span className="text-red-500">*</span>
                     </label>
@@ -208,7 +208,7 @@ const ContactInteractive = () => {
                       value={formData.phone}
                       onChange={handleChange}
                       required
-                      className="w-full rounded-md border border-[#E8E4E0] bg-[#FAFAFA] px-4 py-2.5 text-[#1A1A2E] placeholder:text-[#7A7A7A] focus:outline-none focus:ring-2 focus:ring-[#E63946]"
+                      className="w-full rounded-md border border-[#E5E5E5] bg-[#FAFAFA] px-4 py-2.5 text-[#2C1A60] placeholder:text-[#6B6B6B] focus:outline-none focus:ring-2 focus:ring-[#2C1A60]"
                       placeholder="+91 9876543210"
                     />
                   </div>
@@ -217,7 +217,7 @@ const ContactInteractive = () => {
                   <div>
                     <label
                       htmlFor="subject"
-                      className="mb-2 block text-sm font-medium text-[#1A1A2E]"
+                      className="mb-2 block text-sm font-medium text-[#2C1A60]"
                     >
                       Subject <span className="text-red-500">*</span>
                     </label>
@@ -227,7 +227,7 @@ const ContactInteractive = () => {
                       value={formData.subject}
                       onChange={handleChange}
                       required
-                      className="w-full rounded-md border border-[#E8E4E0] bg-[#FAFAFA] px-4 py-2.5 text-[#1A1A2E] focus:outline-none focus:ring-2 focus:ring-[#E63946]"
+                      className="w-full rounded-md border border-[#E5E5E5] bg-[#FAFAFA] px-4 py-2.5 text-[#2C1A60] focus:outline-none focus:ring-2 focus:ring-[#2C1A60]"
                     >
                       <option value="">Select a subject</option>
                       <option value="general">General Inquiry</option>
@@ -243,7 +243,7 @@ const ContactInteractive = () => {
                 <div>
                   <label
                     htmlFor="message"
-                    className="mb-2 block text-sm font-medium text-[#1A1A2E]"
+                    className="mb-2 block text-sm font-medium text-[#2C1A60]"
                   >
                     Message <span className="text-red-500">*</span>
                   </label>
@@ -254,7 +254,7 @@ const ContactInteractive = () => {
                     onChange={handleChange}
                     required
                     rows={6}
-                    className="w-full rounded-md border border-[#E8E4E0] bg-[#FAFAFA] px-4 py-2.5 text-[#1A1A2E] placeholder:text-[#7A7A7A] focus:outline-none focus:ring-2 focus:ring-[#E63946]"
+                    className="w-full rounded-md border border-[#E5E5E5] bg-[#FAFAFA] px-4 py-2.5 text-[#2C1A60] placeholder:text-[#6B6B6B] focus:outline-none focus:ring-2 focus:ring-[#2C1A60]"
                     placeholder="Tell us about your fashion needs, questions, or feedback..."
                   />
                 </div>
@@ -263,7 +263,7 @@ const ContactInteractive = () => {
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="flex w-full items-center justify-center space-x-2 rounded-md bg-[#E63946] px-6 py-3 font-medium text-[#1A1A2E] transition-smooth hover:scale-[0.98] hover:bg-[#D45A15] disabled:opacity-50 disabled:cursor-not-allowed sm:w-auto"
+                  className="flex w-full items-center justify-center space-x-2 rounded-md bg-[#2C1A60] px-6 py-3 font-medium text-white transition-smooth hover:scale-[0.98] hover:bg-[#1D1045] disabled:opacity-50 disabled:cursor-not-allowed sm:w-auto"
                 >
                   {isLoading ? (
                     <>
@@ -281,18 +281,18 @@ const ContactInteractive = () => {
             </div>
 
             {/* FAQ Section */}
-            <div className="mt-6 rounded-lg border border-[#E8E4E0] bg-white p-4 shadow-sm">
-              <h3 className="mb-4 font-semibold text-[#1A1A2E]">Quick Answers</h3>
+            <div className="mt-6 rounded-lg border border-[#E5E5E5] bg-white p-4 shadow-sm">
+              <h3 className="mb-4 font-semibold text-[#2C1A60]">Quick Answers</h3>
               <div className="space-y-3 text-sm">
                 <div className="flex items-start space-x-2">
                   <Icon
                     name="QuestionMarkCircleIcon"
                     size={16}
-                    className="mt-0.5 text-[#E63946] flex-shrink-0"
+                    className="mt-0.5 text-[#2C1A60] flex-shrink-0"
                   />
                   <div>
-                    <p className="font-medium text-[#1A1A2E]">What are your business hours?</p>
-                    <p className="text-[#7A7A7A]">
+                    <p className="font-medium text-[#2C1A60]">What are your business hours?</p>
+                    <p className="text-[#6B6B6B]">
                       We're available Monday to Saturday, 10 AM - 7 PM IST.
                     </p>
                   </div>
@@ -301,11 +301,11 @@ const ContactInteractive = () => {
                   <Icon
                     name="QuestionMarkCircleIcon"
                     size={16}
-                    className="mt-0.5 text-[#E63946] flex-shrink-0"
+                    className="mt-0.5 text-[#2C1A60] flex-shrink-0"
                   />
                   <div>
-                    <p className="font-medium text-[#1A1A2E]">Do you offer bulk discounts?</p>
-                    <p className="text-[#7A7A7A]">
+                    <p className="font-medium text-[#2C1A60]">Do you offer bulk discounts?</p>
+                    <p className="text-[#6B6B6B]">
                       Yes! Contact us for special pricing on bulk and wholesale orders.
                     </p>
                   </div>
@@ -314,11 +314,11 @@ const ContactInteractive = () => {
                   <Icon
                     name="QuestionMarkCircleIcon"
                     size={16}
-                    className="mt-0.5 text-[#E63946] flex-shrink-0"
+                    className="mt-0.5 text-[#2C1A60] flex-shrink-0"
                   />
                   <div>
-                    <p className="font-medium text-[#1A1A2E]">How long does shipping take?</p>
-                    <p className="text-[#7A7A7A]">
+                    <p className="font-medium text-[#2C1A60]">How long does shipping take?</p>
+                    <p className="text-[#6B6B6B]">
                       Standard delivery takes 3-7 business days across India.
                     </p>
                   </div>
@@ -327,11 +327,11 @@ const ContactInteractive = () => {
                   <Icon
                     name="QuestionMarkCircleIcon"
                     size={16}
-                    className="mt-0.5 text-[#E63946] flex-shrink-0"
+                    className="mt-0.5 text-[#2C1A60] flex-shrink-0"
                   />
                   <div>
-                    <p className="font-medium text-[#1A1A2E]">Do you offer gift wrapping?</p>
-                    <p className="text-[#7A7A7A]">
+                    <p className="font-medium text-[#2C1A60]">Do you offer gift wrapping?</p>
+                    <p className="text-[#6B6B6B]">
                       Yes! We offer premium gift wrapping for all clothing orders.
                     </p>
                   </div>

@@ -10,10 +10,10 @@ export default function ReturnPolicyPage() {
 
         {/* Page Header */}
         <div className="mb-8" data-aos="fade-up">
-          <h1 className="text-3xl md:text-4xl font-bold text-[#1A2A3A] mb-2">
+          <h1 className="text-3xl md:text-4xl font-bold text-[#111111] mb-2">
             Return & Refund Policy
           </h1>
-          <p className="text-[#6B7280] text-sm">Legal Entity: Harbora PRIVATE LIMITED</p>
+          <p className="text-[#6B7280] text-sm">Legal Entity: HARBORA PRIVATE LIMITED</p>
           <p className="text-[#6B7280] text-sm">Last Updated: January 2026</p>
         </div>
 
@@ -24,7 +24,7 @@ export default function ReturnPolicyPage() {
         >
           <div className="prose prose-lg max-w-none text-[#374151]">
             <p className="text-base">
-              At <strong className="text-[#E63946]">Harbora</strong>, we want you to be completely
+              At <strong className="text-[#2C1A60]">Harbora</strong>, we want you to be completely
               satisfied with your purchase. If you are not entirely happy with your order, we are
               here to help. Please read our return policy carefully before initiating a return.
             </p>
@@ -32,7 +32,7 @@ export default function ReturnPolicyPage() {
             <hr className="my-6 border-gray-200" />
 
             {/* Section 1 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">1. Return Window</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">1. Return Window</h2>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
               <li>
                 You may return most new, unopened items within <strong>7 days</strong> of delivery
@@ -42,7 +42,7 @@ export default function ReturnPolicyPage() {
             </ul>
 
             {/* Section 2 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               2. Eligible Items for Return
             </h2>
             <p className="text-base">The following items can be returned:</p>
@@ -54,7 +54,7 @@ export default function ReturnPolicyPage() {
             </ul>
 
             {/* Section 3 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               3. Non-Returnable Items
             </h2>
             <p className="text-base">Certain items cannot be returned:</p>
@@ -68,7 +68,7 @@ export default function ReturnPolicyPage() {
             </ul>
 
             {/* Section 4 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">4. How to Return</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">4. How to Return</h2>
             <p className="text-base">To initiate a return:</p>
             <ol className="list-decimal pl-6 space-y-2 text-base text-[#374151]">
               <li>Log in to your Harbora account</li>
@@ -85,7 +85,7 @@ export default function ReturnPolicyPage() {
             </ol>
 
             {/* Section 5 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">5. Return Shipping</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">5. Return Shipping</h2>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
               <li>
                 <strong>Free returns:</strong> Defective, damaged, or wrong items
@@ -97,7 +97,7 @@ export default function ReturnPolicyPage() {
             </ul>
 
             {/* Section 6 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">6. Refund Processing</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">6. Refund Processing</h2>
             <p className="text-base">Once we receive and inspect your return:</p>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
               <li>
@@ -113,7 +113,7 @@ export default function ReturnPolicyPage() {
             </ul>
 
             {/* Section 7 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">7. Exchanges</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">7. Exchanges</h2>
             <p className="text-base">We offer exchanges for:</p>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
               <li>Defective or damaged items</li>
@@ -125,7 +125,7 @@ export default function ReturnPolicyPage() {
             </p>
 
             {/* Section 8 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               8. Late or Missing Refunds
             </h2>
             <p className="text-base">If you haven't received your refund:</p>
@@ -137,7 +137,7 @@ export default function ReturnPolicyPage() {
             </ul>
 
             {/* Section 9 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               9. Damaged or Defective Items
             </h2>
             <p className="text-base">If you receive a damaged or defective item:</p>
@@ -148,14 +148,14 @@ export default function ReturnPolicyPage() {
             </ul>
 
             {/* Section 10 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">10. Contact Us</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">10. Contact Us</h2>
             <p className="text-base">
               For questions about returns and refunds, please contact us at:
             </p>
             <div className="mt-3 p-4 bg-[#F5F5F7] rounded-lg">
               <p className="text-base">
                 <strong>Email:</strong>{' '}
-                <a href="mailto:Info@harbora.online" className="text-[#E63946] hover:underline">
+                <a href="mailto:info@harbora.online" className="text-[#2C1A60] hover:underline">
                   info@harbora.online
                 </a>
               </p>
@@ -174,9 +174,9 @@ export default function ReturnPolicyPage() {
             <hr className="my-6 border-gray-200" />
 
             {/* Quick Tip */}
-            <div className="bg-[#FFF4E5] border border-[#E63946] rounded-lg p-4">
-              <p className="text-sm text-[#1A2A3A]">
-                <strong className="text-[#E63946]">💡 Quick Tip:</strong> Please inspect your order
+            <div className="bg-[#E1C994] border border-[#2C1A60] rounded-lg p-4">
+              <p className="text-sm text-[#111111]">
+                <strong className="text-[#2C1A60]">💡 Quick Tip:</strong> Please inspect your order
                 immediately upon delivery. Report any issues within 48 hours to ensure faster
                 resolution.
               </p>

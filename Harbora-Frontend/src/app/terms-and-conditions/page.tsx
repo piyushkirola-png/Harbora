@@ -11,8 +11,8 @@ export default function TermsAndConditionsPage() {
 
         {/* Page Header */}
         <div className="mb-8" data-aos="fade-up">
-          <h1 className="text-3xl md:text-4xl font-bold text-[#1A2A3A] mb-2">Terms & Conditions</h1>
-          <p className="text-[#6B7280] text-sm">Legal Entity: Harbora PRIVATE LIMITED</p>
+          <h1 className="text-3xl md:text-4xl font-bold text-[#111111] mb-2">Terms & Conditions</h1>
+          <p className="text-[#6B7280] text-sm">Legal Entity: HARBORA PRIVATE LIMITED</p>
           <p className="text-[#6B7280] text-sm">Last Updated: January 2026</p>
         </div>
 
@@ -23,7 +23,7 @@ export default function TermsAndConditionsPage() {
         >
           <div className="prose prose-lg max-w-none text-[#374151]">
             <p className="text-base">
-              Welcome to <strong className="text-[#E63946]">Harbora PRIVATE LIMITED</strong>.
+              Welcome to <strong className="text-[#2C1A60]">HARBORA PRIVATE LIMITED</strong>.
               By accessing and using our services, you accept and agree to be bound by the terms and
               provisions of this agreement. If you do not agree to these terms, please do not use
               our services.
@@ -32,17 +32,17 @@ export default function TermsAndConditionsPage() {
             <hr className="my-6 border-gray-200" />
 
             {/* Section 1 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               1. Acceptance of Terms
             </h2>
             <p className="text-base">
-              By accessing and using Harbora PRIVATE LIMITED services, you accept and agree
+              By accessing and using HARBORA PRIVATE LIMITED services, you accept and agree
               to be bound by the terms and provisions of this agreement. If you do not agree to
               these terms, please do not use our services.
             </p>
 
             {/* Section 2 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">2. Use of Service</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">2. Use of Service</h2>
             <p className="text-base">
               You agree to use our service only for lawful purposes and in accordance with these
               Terms. You agree not to:
@@ -55,7 +55,7 @@ export default function TermsAndConditionsPage() {
             </ul>
 
             {/* Section 3 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               3. Account Registration
             </h2>
             <p className="text-base">
@@ -70,7 +70,7 @@ export default function TermsAndConditionsPage() {
             </ul>
 
             {/* Section 4 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               4. Product Information and Pricing
             </h2>
             <p className="text-base">
@@ -89,7 +89,7 @@ export default function TermsAndConditionsPage() {
             </ul>
 
             {/* Section 5 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               5. Orders and Payment
             </h2>
             <p className="text-base">When you place an order:</p>
@@ -101,7 +101,7 @@ export default function TermsAndConditionsPage() {
             </ul>
 
             {/* Section 6 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               6. Shipping and Delivery
             </h2>
             <p className="text-base">
@@ -117,7 +117,7 @@ export default function TermsAndConditionsPage() {
             </ul>
 
             {/* Section 7 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               7. Returns and Refunds
             </h2>
             <p className="text-base">
@@ -127,27 +127,27 @@ export default function TermsAndConditionsPage() {
             </p>
 
             {/* Section 8 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               8. Intellectual Property
             </h2>
             <p className="text-base">
               The service and its original content, features, and functionality are owned by
-              Harbora PRIVATE LIMITED and are protected by international copyright,
+              HARBORA PRIVATE LIMITED and are protected by international copyright,
               trademark, patent, trade secret, and other intellectual property laws.
             </p>
 
             {/* Section 9 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               9. Limitation of Liability
             </h2>
             <p className="text-base">
-              To the fullest extent permitted by law, Harbora PRIVATE LIMITED shall not be
+              To the fullest extent permitted by law, HARBORA PRIVATE LIMITED shall not be
               liable for any indirect, incidental, special, consequential, or punitive damages
               resulting from your use of or inability to use the service.
             </p>
 
             {/* Section 10 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">10. Changes to Terms</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">10. Changes to Terms</h2>
             <p className="text-base">
               We reserve the right to modify these terms at any time. We will notify users of any
               material changes by posting the new terms on this page. Your continued use of the
@@ -155,7 +155,7 @@ export default function TermsAndConditionsPage() {
             </p>
 
             {/* Section 11 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               11. Account Suspension and Termination
             </h2>
             <p className="text-base">
@@ -177,9 +177,9 @@ export default function TermsAndConditionsPage() {
             </p>
 
             {/* Section 12 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">12. Force Majeure</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">12. Force Majeure</h2>
             <p className="text-base">
-              Harbora PRIVATE LIMITED shall not be held liable or responsible for any failure
+              HARBORA PRIVATE LIMITED shall not be held liable or responsible for any failure
               or delay in performance of our obligations arising out of or caused by events beyond
               our reasonable control. Such events may include, but are not limited to:
             </p>
@@ -199,7 +199,7 @@ export default function TermsAndConditionsPage() {
             </p>
 
             {/* Section 13 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               13. Governing Law and Jurisdiction
             </h2>
             <p className="text-base">
@@ -215,7 +215,7 @@ export default function TermsAndConditionsPage() {
             </p>
 
             {/* Section 14 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               14. Dispute Resolution
             </h2>
             <p className="text-base">
@@ -247,7 +247,7 @@ export default function TermsAndConditionsPage() {
             </p>
 
             {/* Section 15 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               15. Grievance Officer
             </h2>
             <p className="text-base">
@@ -257,11 +257,11 @@ export default function TermsAndConditionsPage() {
             </p>
             <div className="mt-3 p-4 bg-[#F5F5F7] rounded-lg">
               <p className="text-base">
-                <strong>Name:</strong> Grievance Officer - Harbora PRIVATE LIMITED
+                <strong>Name:</strong> Grievance Officer - HARBORA PRIVATE LIMITED
               </p>
               <p className="text-base">
                 <strong>Email:</strong>{' '}
-                <a href="mailto:info@harbora.online" className="text-[#E63946] hover:underline">
+                <a href="mailto:info@harbora.online" className="text-[#2C1A60] hover:underline">
                   info@harbora.online
                 </a>
               </p>
@@ -278,7 +278,7 @@ export default function TermsAndConditionsPage() {
             </p>
 
             {/* Section 16 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               16. Contact Information
             </h2>
             <p className="text-base">
@@ -286,11 +286,11 @@ export default function TermsAndConditionsPage() {
             </p>
             <div className="mt-3 p-4 bg-[#F5F5F7] rounded-lg">
               <p className="text-base">
-                <strong>Harbora PRIVATE LIMITED</strong>
+                <strong>HARBORA PRIVATE LIMITED</strong>
               </p>
               <p className="text-base">
                 <strong>Email:</strong>{' '}
-                <a href="mailto:Info@harbora.online" className="text-[#E63946] hover:underline">
+                <a href="mailto:info@harbora.online" className="text-[#2C1A60] hover:underline">
                   info@harbora.online
                 </a>
               </p>

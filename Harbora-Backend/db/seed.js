@@ -23,6 +23,13 @@ const CATEGORIES = [
   { name: "Women-Footwear", slug: "women-footwear" },
   { name: "Shirts", slug: "shirts" },
   { name: "Denim", slug: "denim" },
+  { name: "Jackets", slug: "jackets" },
+  { name: "Hoodies", slug: "hoodies" },
+  { name: "Jeans", slug: "jeans" },
+  { name: "Coats", slug: "coats" },
+  { name: "Dresses", slug: "dresses" },
+  { name: "Blazers", slug: "blazers" },
+  { name: "T-Shirts", slug: "t-shirts" },
 ];
 
 const BRANDS = [{ name: "Harbora", slug: "Harbora" }];

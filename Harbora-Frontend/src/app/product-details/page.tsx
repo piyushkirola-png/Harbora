@@ -21,8 +21,8 @@ export default function ProductDetailsPage() {
             fallback={
               <div className="flex items-center justify-center py-16">
                 <div className="text-center">
-                  <div className="h-8 w-8 animate-spin rounded-full border-4 border-[#E63946] border-t-transparent mx-auto mb-4"></div>
-                  <p className="text-[#7A7A7A]">Loading product details...</p>
+                  <div className="h-8 w-8 animate-spin rounded-full border-4 border-[#2C1A60] border-t-transparent mx-auto mb-4"></div>
+                  <p className="text-[#6B6B6B]">Loading product details...</p>
                 </div>
               </div>
             }
@@ -33,58 +33,58 @@ export default function ProductDetailsPage() {
       </main>
 
       {/* Footer */}
-      <footer className="mt-16 border-t border-[#E8E4E0] bg-white">
+      <footer className="mt-16 border-t border-[#E5E5E5] bg-white">
         <div className="mx-auto max-w-full px-4 py-8 sm:px-6">
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             <div>
-              <h3 className="mb-4 font-heading text-lg font-bold text-[#1A1A2E]">About Harbora</h3>
-              <p className="text-sm leading-relaxed text-[#7A7A7A]">
+              <h3 className="mb-4 font-heading text-lg font-bold text-[#2C1A60]">About Harbora</h3>
+              <p className="text-sm leading-relaxed text-[#6B6B6B]">
                 Your premium destination for curated home decor, scented candles, elegant clocks,
                 beautiful photo frames, and thoughtful gift items. Quality products for every
                 beautiful home.
               </p>
             </div>
             <div>
-              <h3 className="mb-4 font-heading text-lg font-bold text-[#1A1A2E]">Quick Links</h3>
-              <ul className="space-y-2 text-sm text-[#7A7A7A]">
-                <li className="hover:text-[#E63946] cursor-pointer transition-colors">About Us</li>
-                <li className="hover:text-[#E63946] cursor-pointer transition-colors">Contact</li>
-                <li className="hover:text-[#E63946] cursor-pointer transition-colors">
+              <h3 className="mb-4 font-heading text-lg font-bold text-[#2C1A60]">Quick Links</h3>
+              <ul className="space-y-2 text-sm text-[#6B6B6B]">
+                <li className="hover:text-primary-foreground cursor-pointer transition-colors">About Us</li>
+                <li className="hover:text-primary-foreground cursor-pointer transition-colors">Contact</li>
+                <li className="hover:text-primary-foreground cursor-pointer transition-colors">
                   Bulk Orders
                 </li>
-                <li className="hover:text-[#E63946] cursor-pointer transition-colors">
+                <li className="hover:text-primary-foreground cursor-pointer transition-colors">
                   Track Order
                 </li>
               </ul>
             </div>
             <div>
-              <h3 className="mb-4 font-heading text-lg font-bold text-[#1A1A2E]">
+              <h3 className="mb-4 font-heading text-lg font-bold text-[#2C1A60]">
                 Customer Service
               </h3>
-              <ul className="space-y-2 text-sm text-[#7A7A7A]">
-                <li className="hover:text-[#E63946] cursor-pointer transition-colors">
+              <ul className="space-y-2 text-sm text-[#6B6B6B]">
+                <li className="hover:text-primary-foreground cursor-pointer transition-colors">
                   Shipping Policy
                 </li>
-                <li className="hover:text-[#E63946] cursor-pointer transition-colors">
+                <li className="hover:text-primary-foreground cursor-pointer transition-colors">
                   Return Policy
                 </li>
-                <li className="hover:text-[#E63946] cursor-pointer transition-colors">
+                <li className="hover:text-primary-foreground cursor-pointer transition-colors">
                   Warranty Info
                 </li>
-                <li className="hover:text-[#E63946] cursor-pointer transition-colors">FAQs</li>
+                <li className="hover:text-primary-foreground cursor-pointer transition-colors">FAQs</li>
               </ul>
             </div>
             <div>
-              <h3 className="mb-4 font-heading text-lg font-bold text-[#1A1A2E]">Contact Us</h3>
-              <ul className="space-y-2 text-sm text-[#7A7A7A]">
+              <h3 className="mb-4 font-heading text-lg font-bold text-[#2C1A60]">Contact Us</h3>
+              <ul className="space-y-2 text-sm text-[#6B6B6B]">
                 <li>Email: contact@harbora.online</li>
                 <li>Phone: +91 9205195112</li>
                 <li>Hours: Mon-Sat, 10AM-7PM</li>
               </ul>
             </div>
           </div>
-          <div className="mt-8 border-t border-[#E8E4E0] pt-6 text-center">
-            <p className="caption text-[#7A7A7A]">
+          <div className="mt-8 border-t border-[#E5E5E5] pt-6 text-center">
+            <p className="caption text-[#6B6B6B]">
               &copy; {new Date().getFullYear()} Harbora Private Limited. All rights reserved.
             </p>
           </div>

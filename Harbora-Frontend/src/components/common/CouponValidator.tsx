@@ -108,14 +108,14 @@ export default function CouponValidator({
             value={couponCode}
             onChange={e => setCouponCode(e.target.value.toUpperCase())}
             placeholder="Enter coupon code"
-            className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#E63946] focus:border-transparent outline-none"
+            className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2C1A60] focus:border-transparent outline-none"
             onKeyPress={e => e.key === 'Enter' && validateCoupon()}
           />
         </div>
         <button
           onClick={validateCoupon}
           disabled={loading || !couponCode.trim()}
-          className="px-4 py-2 bg-[#E63946] text-white rounded-lg hover:bg-[#D45A15] disabled:opacity-50 disabled:cursor-not-allowed"
+          className="px-4 py-2 bg-[#2C1A60] text-white rounded-lg hover:bg-[#1D1045] disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {loading ? 'Validating...' : 'Apply'}
         </button>

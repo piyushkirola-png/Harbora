@@ -11,11 +11,11 @@ import { useAuth } from '@/features/auth/hooks/useAuth';
 const AnnouncementStrip = () => {
   const message = (
     <>
-      <b className="text-[#D4AF37]">15% OFF above ₹1499 · code FALL15</b>{' '}
-      <span className="text-[#D4AF37]">&#10048;</span> 7-day easy returns{' '}
-      <span className="text-[#D4AF37]">&#10048;</span> COD available{' '}
-      <span className="text-[#D4AF37]">&#10048;</span> new drops every wednesday{' '}
-      <span className="text-[#D4AF37]">&#10048;</span>&nbsp;
+      <b className="text-[#E1C994]">15% OFF above ₹1499 · code FALL15</b>{' '}
+      <span className="text-[#E1C994]">&#10048;</span> 7-day easy returns{' '}
+      <span className="text-[#E1C994]">&#10048;</span> COD available{' '}
+      <span className="text-[#E1C994]">&#10048;</span> new drops every wednesday{' '}
+      <span className="text-[#E1C994]">&#10048;</span>&nbsp;
     </>
   );
 
@@ -183,7 +183,7 @@ const Header = () => {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-sm font-medium transition-smooth hover:text-[#E63946] ${isActiveLink(link.href) ? 'text-[#E63946]' : 'text-[#111111]'
+                  className={`text-sm font-medium transition-smooth hover:text-primary ${isActiveLink(link.href) ? 'text-[#2C1A60]' : 'text-[#111111]'
                     }`}
                 >
                   {link.label}
@@ -196,7 +196,7 @@ const Header = () => {
                 <input
                   type="text"
                   placeholder="Search products..."
-                  className="px-3 py-1.5 text-sm border border-[#E8E4E0] rounded-full focus:outline-none focus:border-[#E63946] transition-colors w-40 lg:w-56"
+                  className="px-3 py-1.5 text-sm border border-[#E5E5E5] rounded-full focus:outline-none focus:border-[#2C1A60] transition-colors w-40 lg:w-56"
                 />
               </div>
 
@@ -215,7 +215,7 @@ const Header = () => {
               >
                 <Icon name="ShoppingBagIcon" size={20} className="text-[#111111]" />
                 {isMounted && totalItems > 0 && (
-                  <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#E63946] text-white text-xs font-bold">
+                  <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#2C1A60] text-white text-xs font-bold">
                     {totalItems > 9 ? '9+' : totalItems}
                   </span>
                 )}
@@ -228,12 +228,12 @@ const Header = () => {
                       onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
                       className="flex items-center gap-2 p-2 rounded-full hover:bg-[#F0EDEA] transition-smooth"
                     >
-                      <div className="h-8 w-8 rounded-full bg-[#E63946] flex items-center justify-center text-white font-semibold text-sm">
+                      <div className="h-8 w-8 rounded-full bg-[#2C1A60] flex items-center justify-center text-white font-semibold text-sm">
                         {userName.charAt(0).toUpperCase()}
                       </div>
                     </button>
                     {isUserMenuOpen && (
-                      <div className="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg border border-[#E8E4E0] py-1 z-50">
+                      <div className="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg border border-[#E5E5E5] py-1 z-50">
                         <Link
                           href={user?.role === 'admin' ? '/admin-dashboard' : '/user-dashboard'}
                           className="block px-4 py-2 text-sm text-[#111111] hover:bg-[#F0EDEA] transition-smooth"
@@ -254,7 +254,7 @@ const Header = () => {
                         </Link>
                         <button
                           onClick={handleLogout}
-                          className="block w-full text-left px-4 py-2 text-sm text-[#E74C3C] hover:bg-[#F0EDEA] transition-smooth"
+                          className="block w-full text-left px-4 py-2 text-sm text-[#9E0B23] hover:bg-[#F0EDEA] transition-smooth"
                         >
                           Logout
                         </button>
@@ -290,12 +290,12 @@ const Header = () => {
           </div>
 
           {/* Second Row - Product Categories */}
-          <div className="hidden lg:flex items-center justify-between w-full border-t border-[#E8E4E0] py-3">
+          <div className="hidden lg:flex items-center justify-between w-full border-t border-[#E5E5E5] py-3">
             {categoryLinks.map(category => (
               <Link
                 key={category.href}
                 href={category.href}
-                className={`text-xs xl:text-sm font-medium whitespace-nowrap transition-colors duration-200 hover:text-[#E63946] ${isActiveLink(category.href) ? 'text-[#E63946]' : 'text-[#111111]'
+                className={`text-xs xl:text-sm font-medium whitespace-nowrap transition-colors duration-200 hover:text-primary ${isActiveLink(category.href) ? 'text-[#2C1A60]' : 'text-[#111111]'
                   }`}
               >
                 {category.label}
@@ -304,33 +304,33 @@ const Header = () => {
           </div>
 
           {!isAdminPage && isMobileMenuOpen && (
-            <div className="lg:hidden border-t border-[#E8E4E0] py-4 space-y-3">
+            <div className="lg:hidden border-t border-[#E5E5E5] py-4 space-y-3">
               {navLinks.map(link => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`block text-sm font-medium transition-smooth ${isActiveLink(link.href) ? 'text-[#E63946]' : 'text-[#111111]'
+                  className={`block text-sm font-medium transition-smooth ${isActiveLink(link.href) ? 'text-[#2C1A60]' : 'text-[#111111]'
                     }`}
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {link.label}
                 </Link>
               ))}
-              <div className="pt-2 border-t border-[#E8E4E0]">
+              <div className="pt-2 border-t border-[#E5E5E5]">
                 {isMounted && isAuthenticated ? (
                   <button
                     onClick={() => {
                       handleLogout();
                       setIsMobileMenuOpen(false);
                     }}
-                    className="block w-full text-left text-sm font-medium text-[#E74C3C] transition-smooth"
+                    className="block w-full text-left text-sm font-medium text-[#9E0B23] transition-smooth"
                   >
                     Logout
                   </button>
                 ) : (
                   <Link
                     href="/login"
-                    className="block text-sm font-medium text-[#E63946] transition-smooth"
+                    className="block text-sm font-medium text-[#2C1A60] transition-smooth"
                     onClick={() => setIsMobileMenuOpen(false)}
                   >
                     Sign In

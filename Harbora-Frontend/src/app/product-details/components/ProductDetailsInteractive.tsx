@@ -382,7 +382,7 @@ const ProductDetailsInteractive = () => {
   if (isLoading) {
     return (
       <div className="mx-auto max-w-[1200px] px-4 py-8 sm:px-6">
-        <div className="text-center text-[#7A7A7A]">Loading product details...</div>
+        <div className="text-center text-[#6B6B6B]">Loading product details...</div>
       </div>
     );
   }
@@ -390,7 +390,7 @@ const ProductDetailsInteractive = () => {
   if (!product) {
     return (
       <div className="mx-auto max-w-[1200px] px-4 py-8 sm:px-6">
-        <div className="text-center text-[#7A7A7A]">Product not found</div>
+        <div className="text-center text-[#6B6B6B]">Product not found</div>
       </div>
     );
   }
@@ -444,12 +444,12 @@ const ProductDetailsInteractive = () => {
         </div>
 
         {/* Bulk Pricing Calculator */}
-        <div className="rounded-xl bg-gradient-to-r from-[#F7F3F0] to-[#FAFAFA] p-8 border border-[#E8E4E0]">
+        <div className="rounded-xl bg-gradient-to-r from-[#F7F3F0] to-[#FAFAFA] p-8 border border-[#E5E5E5]">
           <BulkPricingCalculator pricingTiers={pricingTiers} basePrice={selectedVariant.price} />
         </div>
 
         {/* Product Details Tabs */}
-        <div className="rounded-xl border border-[#E8E4E0] bg-white shadow-sm">
+        <div className="rounded-xl border border-[#E5E5E5] bg-white shadow-sm">
           <ProductTabs
             productId={Number(product.id)}
             specifications={specifications}

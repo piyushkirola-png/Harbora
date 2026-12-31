@@ -13,7 +13,7 @@ export default function ShippingDeliveryPage() {
 
         {/* Page Header */}
         <div className="mb-8" data-aos="fade-up">
-          <h1 className="text-3xl md:text-4xl font-bold text-[#1A2A3A] mb-2">
+          <h1 className="text-3xl md:text-4xl font-bold text-[#111111] mb-2">
             Shipping & Delivery
           </h1>
           <p className="text-[#6B7280] text-sm">
@@ -33,7 +33,7 @@ export default function ShippingDeliveryPage() {
         >
           <div className="prose prose-lg max-w-none text-[#374151]">
             <p className="text-base">
-              At <strong className="text-[#E63946]">harbora</strong>, we are committed to
+              At <strong className="text-[#2C1A60]">harbora</strong>, we are committed to
               delivering your orders safely and on time. Please read our shipping and delivery
               policy to understand how we process and deliver your orders.
             </p>
@@ -41,7 +41,7 @@ export default function ShippingDeliveryPage() {
             <hr className="my-6 border-gray-200" />
 
             {/* Section 1 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">1. Shipping Zones</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">1. Shipping Zones</h2>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
               <li>
                 We currently ship to all locations within <strong>India</strong>
@@ -54,20 +54,20 @@ export default function ShippingDeliveryPage() {
             </ul>
 
             {/* Section 2 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               2. Shipping Methods & Costs
             </h2>
             <div className="overflow-x-auto">
               <table className="w-full border-collapse mt-3">
                 <thead>
                   <tr className="bg-[#F5F5F7]">
-                    <th className="border border-gray-200 px-4 py-2 text-left text-sm font-semibold text-[#1A2A3A]">
+                    <th className="border border-gray-200 px-4 py-2 text-left text-sm font-semibold text-[#111111]">
                       Shipping Method
                     </th>
-                    <th className="border border-gray-200 px-4 py-2 text-left text-sm font-semibold text-[#1A2A3A]">
+                    <th className="border border-gray-200 px-4 py-2 text-left text-sm font-semibold text-[#111111]">
                       Delivery Time
                     </th>
-                    <th className="border border-gray-200 px-4 py-2 text-left text-sm font-semibold text-[#1A2A3A]">
+                    <th className="border border-gray-200 px-4 py-2 text-left text-sm font-semibold text-[#111111]">
                       Cost
                     </th>
                   </tr>
@@ -79,11 +79,11 @@ export default function ShippingDeliveryPage() {
                     <td className="border border-gray-200 px-4 py-2 text-sm">₹99 - ₹199</td>
                   </tr>
                   <tr className="bg-[#F5F5F7]">
-                    <td className="border border-gray-200 px-4 py-2 text-sm font-medium text-[#E63946]">
+                    <td className="border border-gray-200 px-4 py-2 text-sm font-medium text-[#2C1A60]">
                       Free Shipping
                     </td>
                     <td className="border border-gray-200 px-4 py-2 text-sm">5-7 Business Days</td>
-                    <td className="border border-gray-200 px-4 py-2 text-sm font-medium text-[#E63946]">
+                    <td className="border border-gray-200 px-4 py-2 text-sm font-medium text-[#2C1A60]">
                       FREE on orders ₹999+
                     </td>
                   </tr>
@@ -100,7 +100,7 @@ export default function ShippingDeliveryPage() {
             </p>
 
             {/* Section 3 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               3. Order Processing Time
             </h2>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
@@ -116,12 +116,12 @@ export default function ShippingDeliveryPage() {
             </ul>
 
             {/* Section 4 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">4. Order Tracking</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">4. Order Tracking</h2>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
               <li>You will receive a tracking link via email once your order is shipped</li>
               <li>
                 You can also track your order on our{' '}
-                <Link href="/order-tracking" className="text-[#E63946] hover:underline">
+                <Link href="/order-tracking" className="text-[#2C1A60] hover:underline">
                   Order Tracking
                 </Link>{' '}
                 page
@@ -131,7 +131,7 @@ export default function ShippingDeliveryPage() {
             </ul>
 
             {/* Section 5 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">5. Delivery Process</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">5. Delivery Process</h2>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
               <li>
                 Our courier partners will deliver your order to the address provided during checkout
@@ -144,27 +144,27 @@ export default function ShippingDeliveryPage() {
             </ul>
 
             {/* Section 6 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">6. Delivery Timeline</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">6. Delivery Timeline</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-3">
               <div className="p-4 bg-[#F5F5F7] rounded-lg text-center">
                 <Icon name="BuildingOfficeIcon" size={28} className="mx-auto text-[#6B7280] mb-2" />
-                <h4 className="font-semibold text-[#1A2A3A]">Metro Cities</h4>
+                <h4 className="font-semibold text-[#111111]">Metro Cities</h4>
                 <p className="text-sm text-[#6B7280]">3-5 Business Days</p>
               </div>
               <div className="p-4 bg-[#F5F5F7] rounded-lg text-center">
                 <Icon name="MapPinIcon" size={28} className="mx-auto text-[#6B7280] mb-2" />
-                <h4 className="font-semibold text-[#1A2A3A]">Tier 2 & 3 Cities</h4>
+                <h4 className="font-semibold text-[#111111]">Tier 2 & 3 Cities</h4>
                 <p className="text-sm text-[#6B7280]">4-7 Business Days</p>
               </div>
               <div className="p-4 bg-[#F5F5F7] rounded-lg text-center">
                 <Icon name="GlobeAltIcon" size={28} className="mx-auto text-[#6B7280] mb-2" />
-                <h4 className="font-semibold text-[#1A2A3A]">Remote Areas</h4>
+                <h4 className="font-semibold text-[#111111]">Remote Areas</h4>
                 <p className="text-sm text-[#6B7280]">7-10 Business Days</p>
               </div>
             </div>
 
             {/* Section 7 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               7. Damaged or Lost Packages
             </h2>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
@@ -184,7 +184,7 @@ export default function ShippingDeliveryPage() {
             </ul>
 
             {/* Section 8 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               8. Undeliverable Packages
             </h2>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
@@ -198,7 +198,7 @@ export default function ShippingDeliveryPage() {
             </ul>
 
             {/* Section 9 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               9. Shipping Restrictions
             </h2>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
@@ -212,20 +212,20 @@ export default function ShippingDeliveryPage() {
             </ul>
 
             {/* Section 10 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               10. Frequently Asked Questions
             </h2>
 
             <div className="space-y-4 mt-3">
               <div className="p-4 border border-gray-200 rounded-lg">
-                <h4 className="font-semibold text-[#1A2A3A]">Do you offer free shipping?</h4>
+                <h4 className="font-semibold text-[#111111]">Do you offer free shipping?</h4>
                 <p className="text-sm text-[#374151]">
                   Yes, we offer free shipping on all orders above ₹999 within India.
                 </p>
               </div>
 
               <div className="p-4 border border-gray-200 rounded-lg">
-                <h4 className="font-semibold text-[#1A2A3A]">
+                <h4 className="font-semibold text-[#111111]">
                   Can I change my delivery address after placing an order?
                 </h4>
                 <p className="text-sm text-[#374151]">
@@ -235,7 +235,7 @@ export default function ShippingDeliveryPage() {
               </div>
 
               <div className="p-4 border border-gray-200 rounded-lg">
-                <h4 className="font-semibold text-[#1A2A3A]">
+                <h4 className="font-semibold text-[#111111]">
                   Will I be notified when my order is delivered?
                 </h4>
                 <p className="text-sm text-[#374151]">
@@ -245,7 +245,7 @@ export default function ShippingDeliveryPage() {
               </div>
 
               <div className="p-4 border border-gray-200 rounded-lg">
-                <h4 className="font-semibold text-[#1A2A3A]">
+                <h4 className="font-semibold text-[#111111]">
                   What happens if I miss the delivery?
                 </h4>
                 <p className="text-sm text-[#374151]">
@@ -256,7 +256,7 @@ export default function ShippingDeliveryPage() {
             </div>
 
             {/* Section 11 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">11. Contact Us</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">11. Contact Us</h2>
             <p className="text-base">
               If you have any questions about our Shipping & Delivery policy, please reach out to
               us:
@@ -264,7 +264,7 @@ export default function ShippingDeliveryPage() {
             <div className="mt-3 p-4 bg-[#F5F5F7] rounded-lg">
               <p className="text-base">
                 <strong>Email:</strong>{' '}
-                <a href="mailto:contact@harbora.online" className="text-[#E63946] hover:underline">
+                <a href="mailto:contact@harbora.online" className="text-[#2C1A60] hover:underline">
                   contact@harbora.online
                 </a>
               </p>
@@ -279,9 +279,9 @@ export default function ShippingDeliveryPage() {
             <hr className="my-6 border-gray-200" />
 
             {/* Quick Tip */}
-            <div className="bg-[#FFF4E5] border border-[#E63946] rounded-lg p-4">
-              <p className="text-sm text-[#1A2A3A]">
-                <strong className="text-[#E63946]">📦 Quick Tip:</strong> Track your order regularly
+            <div className="bg-[#E1C994] border border-[#2C1A60] rounded-lg p-4">
+              <p className="text-sm text-[#111111]">
+                <strong className="text-[#2C1A60]">📦 Quick Tip:</strong> Track your order regularly
                 for real-time updates. If you notice any delays, please contact our support team for
                 assistance.
               </p>

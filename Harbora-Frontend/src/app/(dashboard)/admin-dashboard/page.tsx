@@ -21,9 +21,9 @@ import Icon from '@/components/ui/AppIcon';
 
 // 10-color palette for future-proofing up to 10 categories
 const CATEGORY_COLORS = [
-  '#E63946', // orange
+  '#2C1A60', // orange
   '#8B5E3C', // brown
-  '#317CA2', // blue
+  '#2C1A60', // blue
   '#9CAF88', // sage
   '#E8B4B8', // pink
   '#D4A574', // tan
@@ -200,14 +200,14 @@ export default function AdminOverviewPage() {
                   />
                   <Tooltip
                     formatter={(value: number) => formatCurrency(value)}
-                    labelStyle={{ color: '#1A1A2E' }}
+                    labelStyle={{ color: '#2C1A60' }}
                   />
                   <Line
                     type="monotone"
                     dataKey="revenue"
-                    stroke="#E63946"
+                    stroke="#2C1A60"
                     strokeWidth={3}
-                    dot={{ r: 4, fill: '#E63946' }}
+                    dot={{ r: 4, fill: '#2C1A60' }}
                     activeDot={{ r: 6 }}
                   />
                 </LineChart>
@@ -306,7 +306,7 @@ export default function AdminOverviewPage() {
                     />
                     <Tooltip
                       formatter={(value: number) => formatCurrency(value)}
-                      labelStyle={{ color: '#1A1A2E' }}
+                      labelStyle={{ color: '#2C1A60' }}
                     />
                     <Bar dataKey="value" radius={[6, 6, 0, 0]}>
                       {categoryData.map((entry: any, index: number) => (

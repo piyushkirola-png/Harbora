@@ -14,12 +14,12 @@ interface OrderActionsProps {
   orderStatus?: string;
 }
 
-// Company Details — matches Silvexon-Backend/.env
+// Company Details — matches Harbora-Backend/.env
 const COMPANY_DETAILS = {
-  name: 'Silvexon',
+  name: 'Harbora',
   tagline: 'Premium Fashion & Lifestyle Products',
   address: 'Shop no. 3 DDA MARKET CSC JAGRITI ENCLAVE SHAHDARA DELHI 110092',
-  email: 'support@silvexon.online',
+  email: 'support@harbora.online',
   phone: '+91-9205195112',
   gstin: 'GSTINF239230',
   cin: 'U74999MH2020PTC345678',
@@ -241,11 +241,11 @@ const OrderActions = ({
     const itemRows =
       items.length > 0
         ? items
-            .map((item: any, index: number) => {
-              const qty = Number(item.quantity || 0);
-              const price = Number(item.price || 0);
-              const lineTotal = Number(item.total || qty * price || 0);
-              return `
+          .map((item: any, index: number) => {
+            const qty = Number(item.quantity || 0);
+            const price = Number(item.price || 0);
+            const lineTotal = Number(item.total || qty * price || 0);
+            return `
         <tr>
           <td class="table-cell">
             <div class="item-name">${safe(item.name) || 'Product'}</div>
@@ -255,8 +255,8 @@ const OrderActions = ({
           <td class="table-cell" style="text-align:right;">${rupee}${formatCurrency(lineTotal)}</td>
         </tr>
       `;
-            })
-            .join('')
+          })
+          .join('')
         : fallbackRow;
 
     const htmlContent = `
@@ -271,44 +271,44 @@ const OrderActions = ({
             .toolbar { display: flex; justify-content: flex-end; gap: 10px; padding: 12px 20px; background: #fff; border-bottom: 1px solid #ddd; position: sticky; top: 0; z-index: 100; }
             .btn { padding: 8px 16px; border: 1px solid #333; background: #fff; cursor: pointer; font-size: 12px; border-radius: 4px; transition: all 0.2s; }
             .btn:hover { background: #f5f5f5; }
-            .btn.primary { background: #1a1a2e; color: #fff; }
+            .btn.primary { background: #2C1A60; color: #fff; }
             .btn.primary:hover { background: #333; }
             .page { width: 210mm; min-height: 297mm; margin: 20px auto; background: #fff; border: 1px solid #ddd; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-            .section { border-bottom: 1px solid #e8e4e0; padding: 12px 20px; }
+            .section { border-bottom: 1px solid #E5E5E5; padding: 12px 20px; }
             .section:last-child { border-bottom: none; }
-            .invoice-header { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 3px solid #1a1a2e; background: #fafafa; }
+            .invoice-header { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 3px solid #2C1A60; background: #fafafa; }
             .header-left { display: flex; align-items: center; gap: 16px; }
-            .company-logo { width: 70px; height: 70px; object-fit: contain; border: 1px solid #e8e4e0; padding: 4px; border-radius: 4px; }
-            .company-name { font-size: 24px; font-weight: 700; color: #1a1a2e; letter-spacing: 1px; }
+            .company-logo { width: 70px; height: 70px; object-fit: contain; border: 1px solid #E5E5E5; padding: 4px; border-radius: 4px; }
+            .company-name { font-size: 24px; font-weight: 700; color: #2C1A60; letter-spacing: 1px; }
             .company-tagline { font-size: 11px; color: #666; margin-top: 2px; }
             .header-right { text-align: right; }
-            .invoice-title { font-size: 20px; font-weight: 700; color: #1a1a2e; letter-spacing: 2px; }
+            .invoice-title { font-size: 20px; font-weight: 700; color: #2C1A60; letter-spacing: 2px; }
             .flex { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; }
             .muted { color: #666; font-size: 11px; }
             .right { text-align: right; }
             .company-details { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 11px; color: #444; padding: 8px 0; }
             .company-details-item { display: flex; gap: 4px; }
-            .company-details-item strong { font-weight: 600; color: #1a1a2e; min-width: 60px; }
-            .address-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid #e8e4e0; }
-            .address-block { padding: 12px 20px; border-right: 1px solid #e8e4e0; }
+            .company-details-item strong { font-weight: 600; color: #2C1A60; min-width: 60px; }
+            .address-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid #E5E5E5; }
+            .address-block { padding: 12px 20px; border-right: 1px solid #E5E5E5; }
             .address-block:last-child { border-right: none; }
-            .address-title { font-weight: 700; margin-bottom: 6px; font-size: 13px; color: #1a1a2e; }
+            .address-title { font-weight: 700; margin-bottom: 6px; font-size: 13px; color: #2C1A60; }
             table { width: 100%; border-collapse: collapse; }
             th, td { border: 1px solid #ddd; padding: 8px 10px; vertical-align: middle; }
-            th { background: #f5f5f5; text-align: left; font-weight: 600; font-size: 11px; color: #1a1a2e; }
+            th { background: #f5f5f5; text-align: left; font-weight: 600; font-size: 11px; color: #2C1A60; }
             .table-cell { font-size: 11px; }
             .text-right { text-align: right; }
             .text-center { text-align: center; }
-            .item-name { font-weight: 600; color: #1a1a2e; }
+            .item-name { font-weight: 600; color: #2C1A60; }
             .summary { max-width: 320px; margin-left: auto; padding: 4px 0; }
             .summary-row { display: flex; justify-content: space-between; padding: 5px 0; font-size: 12px; }
-            .summary-row.total { font-weight: 700; border-top: 2px solid #1a1a2e; padding-top: 8px; margin-top: 5px; font-size: 14px; color: #1a1a2e; }
+            .summary-row.total { font-weight: 700; border-top: 2px solid #2C1A60; padding-top: 8px; margin-top: 5px; font-size: 14px; color: #2C1A60; }
             .footer { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 11px; }
             .signature { text-align: right; }
-            .signature-line { border-top: 1px solid #1a1a2e; margin-top: 30px; padding-top: 4px; font-weight: 600; }
-            .thank-you { text-align: center; font-size: 14px; font-weight: 600; color: #1a1a2e; padding: 12px 0 4px 0; letter-spacing: 1px; }
-            .bill-header { text-align: center; font-size: 16px; font-weight: 700; color: #1a1a2e; padding: 8px 0; border-bottom: 2px dashed #1a1a2e; margin-bottom: 12px; }
-            .bill-footer { text-align: center; font-size: 10px; color: #666; padding-top: 8px; border-top: 2px dashed #1a1a2e; margin-top: 12px; }
+            .signature-line { border-top: 1px solid #2C1A60; margin-top: 30px; padding-top: 4px; font-weight: 600; }
+            .thank-you { text-align: center; font-size: 14px; font-weight: 600; color: #2C1A60; padding: 12px 0 4px 0; letter-spacing: 1px; }
+            .bill-header { text-align: center; font-size: 16px; font-weight: 700; color: #2C1A60; padding: 8px 0; border-bottom: 2px dashed #2C1A60; margin-bottom: 12px; }
+            .bill-footer { text-align: center; font-size: 10px; color: #666; padding-top: 8px; border-top: 2px dashed #2C1A60; margin-top: 12px; }
             @media print { body { background: #fff; } .toolbar { display: none; } .page { margin: 0; border: none; width: auto; min-height: auto; box-shadow: none; } }
           </style>
         </head>
@@ -331,7 +331,7 @@ const OrderActions = ({
                 <div style="font-size:10px;color:#666;margin-top:4px;">GST Invoice</div>
               </div>
             </div>
-            <div class="section" style="background:#fafafa;border-bottom:2px solid #e8e4e0;">
+            <div class="section" style="background:#fafafa;border-bottom:2px solid #E5E5E5;">
               <div class="company-details">
                 <div class="company-details-item"><strong>Address:</strong><span>${COMPANY_DETAILS.address}</span></div>
                 <div class="company-details-item"><strong>Email:</strong><span>${COMPANY_DETAILS.email}</span></div>
@@ -645,11 +645,10 @@ const OrderActions = ({
 
         {showSuccessMessage && (
           <div
-            className={`mt-4 p-4 rounded-lg ${
-              showSuccessMessage.type === 'cancel'
-                ? 'bg-green-50 border border-green-200'
-                : 'bg-blue-50 border border-blue-200'
-            }`}
+            className={`mt-4 p-4 rounded-lg ${showSuccessMessage.type === 'cancel'
+              ? 'bg-green-50 border border-green-200'
+              : 'bg-blue-50 border border-blue-200'
+              }`}
           >
             <div className="flex items-start gap-3">
               <Icon

@@ -1,39 +1,25 @@
 'use client';
 
-import PartyHero from './PartyHero';
-import Category from './Category';
-import JustDropped from './JustDropped';
-import NewArrivals from './NewArrivals';
-import PartyCollection from './PartyCollection';
-import AnimalCollection from './AnimalCollection';
-import VacationCollection from './VacationCollection';
-import PuffCollection from './PuffCollection';
-import WinterCollection from './WinterCollection';
-import PolkaCollection from './PolkaCollection';
-import StripesCollection from './StripesCollection';
-import BareCollection from './BareCollection';
-import LovedCollection from './LovedCollection';
-import WornLife from './WornLife';
-import BrandStory from './BrandStory';
+import HeroSlider from './HeroSlider';
+import NewArrivalsSection from './NewArrivalsSection';
+import MostBought from './MostBought';
+import CategoriesGrid from './CategoriesGrid';
+import MatchTheMood from './MatchTheMood';
+import BestPicks from './BestPicks';
+import EditorialBanners from './EditorialBanners';
+import ProductGrid20 from './ProductGrid20';
 
 const HomepageInteractive = () => {
   return (
     <main>
-      <PartyHero />
-      <Category />
-      <JustDropped />
-      <NewArrivals />
-      <PartyCollection />
-      <AnimalCollection />
-      <VacationCollection />
-      <PuffCollection />
-      <WinterCollection />
-      <PolkaCollection />
-      <StripesCollection />
-      <BareCollection />
-      <LovedCollection />
-      <WornLife />
-      <BrandStory />
+      <HeroSlider />
+      <NewArrivalsSection />
+      <MostBought />
+      <CategoriesGrid />
+      <MatchTheMood />
+      <BestPicks />
+      <EditorialBanners />
+      <ProductGrid20 />
     </main>
   );
 };

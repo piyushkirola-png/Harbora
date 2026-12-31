@@ -65,7 +65,7 @@ export default function AdminProfilePage() {
         <div className="flex items-center gap-3">
           <button
             onClick={() => setIsEditing(!isEditing)}
-            className="px-5 py-2.5 bg-[#E63946] text-[#1A1A2E] rounded-lg hover:bg-[#D45A15] transition flex items-center gap-2 font-medium"
+            className="px-5 py-2.5 bg-[#2C1A60] text-white rounded-lg hover:bg-[#1D1045] transition flex items-center gap-2 font-medium"
           >
             <Icon name={isEditing ? 'XMarkIcon' : 'PencilIcon'} size={18} />
             {isEditing ? 'Cancel' : 'Edit Profile'}
@@ -77,7 +77,7 @@ export default function AdminProfilePage() {
         <form onSubmit={handleSubmit}>
           <div className="flex flex-col items-center mb-8">
             <div className="relative">
-              <div className="w-32 h-32 rounded-full overflow-hidden bg-gray-100 border-4 border-[#E63946]">
+              <div className="w-32 h-32 rounded-full overflow-hidden bg-gray-100 border-4 border-[#2C1A60]">
                 {imagePreview ? (
                   <Image
                     src={imagePreview}
@@ -87,13 +87,13 @@ export default function AdminProfilePage() {
                     className="object-cover w-full h-full"
                   />
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center bg-[#E63946] text-white text-4xl font-bold">
+                  <div className="w-full h-full flex items-center justify-center bg-[#2C1A60] text-white text-4xl font-bold">
                     {userInitial}
                   </div>
                 )}
               </div>
               {isEditing && (
-                <label className="absolute bottom-1 right-1 bg-[#E63946] text-[#1A1A2E] p-2.5 rounded-full cursor-pointer hover:bg-[#D45A15] transition shadow-lg">
+                <label className="absolute bottom-1 right-1 bg-[#2C1A60] text-white p-2.5 rounded-full cursor-pointer hover:bg-[#1D1045] transition shadow-lg">
                   <Icon name="CameraIcon" size={18} />
                   <input
                     type="file"
@@ -116,7 +116,7 @@ export default function AdminProfilePage() {
                 value={formData.fullName}
                 onChange={e => setFormData({ ...formData, fullName: e.target.value })}
                 disabled={!isEditing}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#E63946] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2C1A60] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
               />
             </div>
 
@@ -127,7 +127,7 @@ export default function AdminProfilePage() {
                 value={formData.email}
                 onChange={e => setFormData({ ...formData, email: e.target.value })}
                 disabled={!isEditing}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#E63946] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2C1A60] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
               />
             </div>
 
@@ -138,7 +138,7 @@ export default function AdminProfilePage() {
                 value={formData.mobile}
                 onChange={e => setFormData({ ...formData, mobile: e.target.value })}
                 disabled={!isEditing}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#E63946] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2C1A60] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
               />
             </div>
 
@@ -157,7 +157,7 @@ export default function AdminProfilePage() {
             <div className="mt-8 flex gap-3">
               <button
                 type="submit"
-                className="px-8 py-3 bg-[#E63946] text-[#1A1A2E] rounded-lg hover:bg-[#D45A15] transition font-medium"
+                className="px-8 py-3 bg-[#2C1A60] text-white rounded-lg hover:bg-[#1D1045] transition font-medium"
               >
                 Save Changes
               </button>

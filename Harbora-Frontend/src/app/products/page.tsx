@@ -16,10 +16,10 @@ export default function ProductCatalogPage() {
         <Breadcrumb />
 
         <div className="mb-4" data-aos="fade-up">
-          <h1 className="mb-2 font-heading text-3xl font-bold text-[#1A1A2E] sm:text-4xl">
+          <h1 className="mb-2 font-heading text-3xl font-bold text-[#2C1A60] sm:text-4xl">
             Product Catalog
           </h1>
-          <p className="text-[#7A7A7A]">
+          <p className="text-[#6B6B6B]">
             Discover our premium collection of fashion clothing, casual wear, ethnic wear, jeans,
             and curated style essentials
           </p>

@@ -5,7 +5,6 @@ export function middleware(request: NextRequest) {
   const token = request.cookies.get('auth_token')?.value;
   const { pathname } = request.nextUrl;
 
-  // ✅ Redirect common paths
   const redirectMap: Record<string, string> = {
     '/profile': '/user-dashboard/profile',
     '/orders': '/user-dashboard/orders',
@@ -14,15 +13,13 @@ export function middleware(request: NextRequest) {
     '/addresses': '/user-dashboard/addresses',
     '/saved-cards': '/user-dashboard/saved-cards',
     '/notifications': '/user-dashboard/notifications',
-    '/categories': '/products', // ✅ Categories redirect to products
+    '/categories': '/products',
   };
 
-  // Check if path needs redirect
   if (pathname in redirectMap) {
     return NextResponse.redirect(new URL(redirectMap[pathname], request.url));
   }
 
-  // Protected routes that require authentication
   const protectedRoutes = ['/user-dashboard', '/admin-dashboard'];
   const isProtectedRoute = protectedRoutes.some(route => pathname.startsWith(route));
 
@@ -44,6 +41,6 @@ export const config = {
     '/addresses',
     '/saved-cards',
     '/notifications',
-    '/categories', // ✅ Add categories to matcher
+    '/categories',
   ],
 };

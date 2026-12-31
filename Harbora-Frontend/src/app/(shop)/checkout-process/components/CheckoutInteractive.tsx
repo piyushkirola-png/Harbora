@@ -265,7 +265,7 @@ const CheckoutInteractive = () => {
               resolve();
             },
           },
-          theme: { color: '#C8102E' },
+          theme: { color: '#2C1A60' },
         });
         instance.open();
       };

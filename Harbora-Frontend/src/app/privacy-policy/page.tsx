@@ -10,8 +10,8 @@ export default function PrivacyPolicyPage() {
 
         {/* Page Header */}
         <div className="mb-8" data-aos="fade-up">
-          <h1 className="text-3xl md:text-4xl font-bold text-[#1A2A3A] mb-2">Privacy Policy</h1>
-          <p className="text-[#6B7280] text-sm">Legal Entity: SILVEXON PRIVATE LIMITED</p>
+          <h1 className="text-3xl md:text-4xl font-bold text-[#111111] mb-2">Privacy Policy</h1>
+          <p className="text-[#6B7280] text-sm">Legal Entity: HARBORA PRIVATE LIMITED</p>
           <p className="text-[#6B7280] text-sm">Effective Date: 15 January 2026</p>
           <p className="text-[#6B7280] text-sm">Last Updated: January 2026</p>
         </div>
@@ -23,7 +23,7 @@ export default function PrivacyPolicyPage() {
         >
           <div className="prose prose-lg max-w-none text-[#374151]">
             <p className="text-base">
-              At <strong className="text-[#E63946]">SILVEXON PRIVATE LIMITED</strong>, we
+              At <strong className="text-[#2C1A60]">HARBORA PRIVATE LIMITED</strong>, we
               value your privacy and are committed to protecting your personal information. This
               policy describes how we collect, use, and safeguard your data through our ecommerce
               store, mobile application, and social platforms. It also explains the purpose of data
@@ -40,7 +40,7 @@ export default function PrivacyPolicyPage() {
             <hr className="my-6 border-gray-200" />
 
             {/* Section 1 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               1. Information We Collect
             </h2>
             <p className="text-base">
@@ -93,7 +93,7 @@ export default function PrivacyPolicyPage() {
             </ul>
 
             {/* Section 2 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               2. How Do We Collect Your Data
             </h2>
             <p className="text-base">We collect data in the following ways:</p>
@@ -118,7 +118,7 @@ export default function PrivacyPolicyPage() {
             </ul>
 
             {/* Section 3 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               3. How We Use Your Information
             </h2>
             <p className="text-base">We use the data collected to:</p>
@@ -133,7 +133,7 @@ export default function PrivacyPolicyPage() {
             </ul>
 
             {/* Section 4 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               4. Sharing Your Information
             </h2>
             <p className="text-base">
@@ -155,7 +155,7 @@ export default function PrivacyPolicyPage() {
             </ul>
 
             {/* Section 5 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">5. Data Security</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">5. Data Security</h2>
             <p className="text-base">
               We use industry-standard encryption and security measures to protect your data. Data
               security measures include technical and organizational measures to keep your data
@@ -165,7 +165,7 @@ export default function PrivacyPolicyPage() {
             </p>
 
             {/* Section 6 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">6. Data Retention</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">6. Data Retention</h2>
             <p className="text-base">
               We retain your personal data for as long as necessary to fulfill the purposes outlined
               in this policy, unless a longer retention period is required or permitted by law.
@@ -186,7 +186,7 @@ export default function PrivacyPolicyPage() {
             </ul>
 
             {/* Section 7 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               7. Your Rights for Data Protection & Privacy
             </h2>
             <p className="text-base">
@@ -215,9 +215,9 @@ export default function PrivacyPolicyPage() {
             </ul>
 
             {/* Section 8 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">8. Cookie Policy</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">8. Cookie Policy</h2>
             <p className="text-base">
-              At SILVEXON PRIVATE LIMITED, we value our users' privacy. We try to be
+              At HARBORA PRIVATE LIMITED, we value our users' privacy. We try to be
               transparent about how we collect and use your data. Cookies are small text files that
               are placed on a user's device when they use any website. These files capture your
               preferences, browsing history, and experience through your web activities.
@@ -281,7 +281,7 @@ export default function PrivacyPolicyPage() {
             </p>
 
             {/* Section 9 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               9. Children's Privacy
             </h2>
             <p className="text-base">
@@ -294,13 +294,13 @@ export default function PrivacyPolicyPage() {
             </p>
 
             {/* Section 10 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               10. Third-Party Links
             </h2>
             <p className="text-base">
               Our Platform might include links to third-party websites, services, or applications
               for your information and convenience. These external links are not controlled by us
-              and have their own privacy policies, terms of use, and cookie consents. Silvexon TRADE
+              and have their own privacy policies, terms of use, and cookie consents. Harbora TRADE
               PRIVATE LIMITED is not responsible for the content, security, or privacy practices of
               such third-party platforms. We strongly recommend reviewing the privacy statements of
               any third-party websites before submitting personal data. Your use of such third-party
@@ -308,7 +308,7 @@ export default function PrivacyPolicyPage() {
             </p>
 
             {/* Section 11 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">11. Legal Compliance</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">11. Legal Compliance</h2>
             <p className="text-base">This Privacy Policy is governed by and complies with:</p>
             <ul className="list-disc pl-6 space-y-1 text-base text-[#374151]">
               <li>The Information Technology Act, 2000 and its amendments</li>
@@ -321,7 +321,7 @@ export default function PrivacyPolicyPage() {
             </ul>
 
             {/* Section 12 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               12. Changes to This Policy
             </h2>
             <p className="text-base">
@@ -331,7 +331,7 @@ export default function PrivacyPolicyPage() {
             </p>
 
             {/* Section 13 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">
               13. Grievance Officer
             </h2>
             <p className="text-base">
@@ -341,12 +341,12 @@ export default function PrivacyPolicyPage() {
             </p>
             <div className="mt-3 p-4 bg-[#F5F5F7] rounded-lg">
               <p className="text-base">
-                <strong>Name:</strong> Grievance Officer - SILVEXON PRIVATE LIMITED
+                <strong>Name:</strong> Grievance Officer - HARBORA PRIVATE LIMITED
               </p>
               <p className="text-base">
                 <strong>Email:</strong>{' '}
-                <a href="mailto:Info@silvexon.online" className="text-[#E63946] hover:underline">
-                  Info@silvexon.online
+                <a href="mailto:info@harbora.online" className="text-[#2C1A60] hover:underline">
+                  info@harbora.online
                 </a>
               </p>
               <p className="text-base">
@@ -362,19 +362,19 @@ export default function PrivacyPolicyPage() {
             </p>
 
             {/* Section 14 */}
-            <h2 className="text-xl font-semibold text-[#1A2A3A] mt-8 mb-3">14. Contact Us</h2>
+            <h2 className="text-xl font-semibold text-[#111111] mt-8 mb-3">14. Contact Us</h2>
             <p className="text-base">
               For queries related to data safety, privacy, or any other concerns, please contact us
               at:
             </p>
             <div className="mt-3 p-4 bg-[#F5F5F7] rounded-lg">
               <p className="text-base">
-                <strong>SILVEXON PRIVATE LIMITED</strong>
+                <strong>HARBORA PRIVATE LIMITED</strong>
               </p>
               <p className="text-base">
                 <strong>Email:</strong>{' '}
-                <a href="mailto:Info@silvexon.online" className="text-[#E63946] hover:underline">
-                  Info@silvexon.online
+                <a href="mailto:info@harbora.online" className="text-[#2C1A60] hover:underline">
+                  info@harbora.online
                 </a>
               </p>
               <p className="text-base">

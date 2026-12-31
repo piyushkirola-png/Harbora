@@ -55,7 +55,7 @@ export default function CartItem({
 
   return (
     <div
-      className={`flex flex-col gap-4 rounded-lg border border-[#E8E4E0] bg-white p-4 transition-smooth sm:flex-row ${
+      className={`flex flex-col gap-4 rounded-lg border border-[#E5E5E5] bg-white p-4 transition-smooth sm:flex-row ${
         isRemoving ? 'opacity-0 scale-95' : 'opacity-100 scale-100'
       }`}
     >
@@ -73,17 +73,17 @@ export default function CartItem({
         <div>
           <div className="mb-2 flex items-start justify-between">
             <div className="flex-1">
-              <h3 className="font-heading text-lg font-semibold text-[#1A1A2E]">{item.name}</h3>
-              {item.variant && <p className="mt-1 text-sm text-[#7A7A7A]">{item.variant}</p>}
+              <h3 className="font-heading text-lg font-semibold text-[#2C1A60]">{item.name}</h3>
+              {item.variant && <p className="mt-1 text-sm text-[#6B6B6B]">{item.variant}</p>}
               {item.packingStandard && (
-                <p className="mt-1 text-xs font-medium text-[#E63946]">
+                <p className="mt-1 text-xs font-medium text-[#2C1A60]">
                   Pack of {item.packingStandard}
                 </p>
               )}
             </div>
             <button
               onClick={handleRemove}
-              className="ml-2 flex h-8 w-8 items-center justify-center rounded-md text-[#7A7A7A] transition-smooth hover:bg-[#FEE2E2] hover:text-[#E74C3C]"
+              className="ml-2 flex h-8 w-8 items-center justify-center rounded-md text-[#6B6B6B] transition-smooth hover:bg-[#FEE2E2] hover:text-[#9E0B23]"
               aria-label="Remove item"
             >
               <Icon name="TrashIcon" size={18} />
@@ -95,21 +95,21 @@ export default function CartItem({
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-4">
             <div className="flex items-center gap-2">
-              <span className="text-sm text-[#7A7A7A]">Qty:</span>
-              <div className="flex items-center rounded-md border border-[#E8E4E0]">
+              <span className="text-sm text-[#6B6B6B]">Qty:</span>
+              <div className="flex items-center rounded-md border border-[#E5E5E5]">
                 <button
                   onClick={handleDecrease}
-                  className="flex h-8 w-8 items-center justify-center text-[#1A1A2E] transition-smooth hover:bg-[#FAFAFA]"
+                  className="flex h-8 w-8 items-center justify-center text-[#2C1A60] transition-smooth hover:bg-[#FAFAFA]"
                   aria-label="Decrease quantity"
                 >
                   <Icon name="MinusIcon" size={16} />
                 </button>
-                <span className="data-text h-8 w-16 border-x border-[#E8E4E0] bg-transparent text-center text-sm leading-8 text-[#1A1A2E]">
+                <span className="data-text h-8 w-16 border-x border-[#E5E5E5] bg-transparent text-center text-sm leading-8 text-[#2C1A60]">
                   {item.quantity}
                 </span>
                 <button
                   onClick={handleIncrease}
-                  className="flex h-8 w-8 items-center justify-center text-[#1A1A2E] transition-smooth hover:bg-[#FAFAFA]"
+                  className="flex h-8 w-8 items-center justify-center text-[#2C1A60] transition-smooth hover:bg-[#FAFAFA]"
                   aria-label="Increase quantity"
                 >
                   <Icon name="PlusIcon" size={16} />
@@ -120,11 +120,11 @@ export default function CartItem({
 
           {/* Price - Current price then original price (crossed out) */}
           <div className="text-right">
-            <p className="data-text text-xl font-semibold text-[#1A1A2E]">
+            <p className="data-text text-xl font-semibold text-[#2C1A60]">
               ₹{itemTotal.toLocaleString('en-IN')}
             </p>
             {itemOriginalTotal && itemOriginalTotal > itemTotal && (
-              <p className="text-sm text-[#7A7A7A] line-through">
+              <p className="text-sm text-[#6B6B6B] line-through">
                 ₹{itemOriginalTotal.toLocaleString('en-IN')}
               </p>
             )}
@@ -134,7 +134,7 @@ export default function CartItem({
         {/* Save for Later */}
         <button
           onClick={() => onSaveForLater(item.id)}
-          className="mt-3 flex w-fit items-center gap-2 text-sm text-[#E63946] transition-smooth hover:underline"
+          className="mt-3 flex w-fit items-center gap-2 text-sm text-[#2C1A60] transition-smooth hover:underline"
         >
           <Icon name="BookmarkIcon" size={16} />
           Save for Later

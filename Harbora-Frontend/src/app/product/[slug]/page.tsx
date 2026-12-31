@@ -16,7 +16,7 @@ export default function ProductDetailsPage() {
         <Breadcrumb />
         <Suspense
           fallback={
-            <div className="text-center py-8 text-[#7A7A7A]">Loading product details...</div>
+            <div className="text-center py-8 text-[#6B6B6B]">Loading product details...</div>
           }
         >
           <ProductDetailsInteractive />

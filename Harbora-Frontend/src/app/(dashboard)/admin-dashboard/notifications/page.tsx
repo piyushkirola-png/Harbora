@@ -117,13 +117,13 @@ export default function NotificationsPage() {
           <div className="flex gap-3">
             <button
               onClick={handleMarkAllAsRead}
-              className="px-4 py-2 bg-[#E63946] text-[#1A1A2E] rounded-lg hover:bg-[#D45A15] flex items-center gap-2"
+              className="px-4 py-2 bg-[#2C1A60] text-white rounded-lg hover:bg-[#1D1045] flex items-center gap-2"
             >
               <Check size={18} /> Mark All Read
             </button>
             <button
               onClick={() => setShowCreateModal(true)}
-              className="px-4 py-2 bg-[#E63946] text-[#1A1A2E] rounded-lg hover:bg-[#D45A15] flex items-center gap-2"
+              className="px-4 py-2 bg-[#2C1A60] text-white rounded-lg hover:bg-[#1D1045] flex items-center gap-2"
             >
               <Plus size={18} /> Create
             </button>
@@ -403,7 +403,7 @@ export default function NotificationsPage() {
               <div className="flex gap-3">
                 <button
                   type="submit"
-                  className="flex-1 px-4 py-2 bg-[#E63946] text-[#1A1A2E] rounded hover:bg-[#D45A15]"
+                  className="flex-1 px-4 py-2 bg-[#2C1A60] text-white rounded hover:bg-[#1D1045]"
                 >
                   Create
                 </button>

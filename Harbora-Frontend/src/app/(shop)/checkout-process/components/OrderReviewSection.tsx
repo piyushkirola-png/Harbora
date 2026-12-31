@@ -36,7 +36,7 @@ const OrderReviewSection: React.FC<OrderReviewSectionProps> = ({
 
   return (
     <div>
-      <h3 className="mb-4 font-heading text-lg font-semibold text-[#1A2A3A]">Order Summary</h3>
+      <h3 className="mb-4 font-heading text-lg font-semibold text-[#111111]">Order Summary</h3>
 
       {/* Items */}
       <div className="max-h-60 overflow-y-auto space-y-3 mb-4">
@@ -60,14 +60,14 @@ const OrderReviewSection: React.FC<OrderReviewSectionProps> = ({
                 )}
               </div>
               <div className="flex-1 min-w-0">
-                <p className="text-sm font-medium text-[#1A2A3A] truncate">{item.name}</p>
+                <p className="text-sm font-medium text-[#111111] truncate">{item.name}</p>
                 {item.variant && <p className="text-xs text-[#6B7280]">{item.variant}</p>}
-                <p className="text-sm text-[#1A2A3A]">
+                <p className="text-sm text-[#111111]">
                   ₹{price.toFixed(2)} × {item.quantity}
                 </p>
               </div>
               <div className="text-right">
-                <p className="text-sm font-medium text-[#1A2A3A]">
+                <p className="text-sm font-medium text-[#111111]">
                   ₹{(price * item.quantity).toFixed(2)}
                 </p>
               </div>
@@ -96,7 +96,7 @@ const OrderReviewSection: React.FC<OrderReviewSectionProps> = ({
             <span>-₹{discount.toFixed(2)}</span>
           </div>
         )}
-        <div className="flex justify-between border-t border-gray-200 pt-3 text-lg font-bold text-[#1A2A3A]">
+        <div className="flex justify-between border-t border-gray-200 pt-3 text-lg font-bold text-[#111111]">
           <span>Total</span>
           <span>₹{total.toFixed(2)}</span>
         </div>

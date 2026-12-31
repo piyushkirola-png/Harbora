@@ -300,7 +300,7 @@ export default function CouponsPage() {
       <div className="flex-1 p-6">
         <Breadcrumb />
         <div className="flex items-center justify-center h-64">
-          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#E63946]"></div>
+          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#2C1A60]"></div>
         </div>
       </div>
     );
@@ -321,7 +321,7 @@ export default function CouponsPage() {
               fetchCoupons();
               fetchStats();
             }}
-            className="bg-[#E63946] text-white px-6 py-2 rounded-lg hover:bg-[#D45A15] transition-all"
+            className="bg-[#2C1A60] text-white px-6 py-2 rounded-lg hover:bg-[#1D1045] transition-all"
           >
             Retry
           </button>
@@ -335,10 +335,10 @@ export default function CouponsPage() {
       <Breadcrumb />
       <div className="space-y-6">
         <div className="flex justify-between items-center">
-          <h1 className="text-3xl font-bold text-[#1A1A2E]">Coupons Management</h1>
+          <h1 className="text-3xl font-bold text-[#2C1A60]">Coupons Management</h1>
           <button
             onClick={() => setShowForm(true)}
-            className="bg-[#E63946] text-white px-4 py-2 rounded-lg hover:bg-[#D45A15] flex items-center gap-2"
+            className="bg-[#2C1A60] text-white px-4 py-2 rounded-lg hover:bg-[#1D1045] flex items-center gap-2"
           >
             <Plus className="w-4 h-4" />
             Add Coupon
@@ -349,7 +349,7 @@ export default function CouponsPage() {
         <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
           <div className="bg-white p-4 rounded-lg shadow-sm border">
             <h3 className="text-sm font-medium text-gray-500">Total Coupons</h3>
-            <p className="text-2xl font-bold text-[#1A1A2E]">{stats.totalCoupons}</p>
+            <p className="text-2xl font-bold text-[#2C1A60]">{stats.totalCoupons}</p>
           </div>
           <div className="bg-white p-4 rounded-lg shadow-sm border">
             <h3 className="text-sm font-medium text-gray-500">Active</h3>
@@ -540,7 +540,7 @@ export default function CouponsPage() {
                     </button>
                     <button
                       type="submit"
-                      className="px-3 py-1.5 bg-[#E63946] text-white rounded-lg hover:bg-[#D45A15] text-sm"
+                      className="px-3 py-1.5 bg-[#2C1A60] text-white rounded-lg hover:bg-[#1D1045] text-sm"
                     >
                       {editingCoupon ? 'Update' : 'Create'}
                     </button>

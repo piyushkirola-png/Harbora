@@ -5,14 +5,21 @@ export default {
   theme: {
     container: {
       center: true,
-      padding: { DEFAULT: '1rem', sm: '1.5rem', lg: '2rem' },
-      screens: { '2xl': '1536px' },
+      padding: {
+        DEFAULT: '1rem',
+        sm: '1.5rem',
+        lg: '2rem',
+      },
+      screens: {
+        '2xl': '1536px',
+      },
     },
     extend: {
       colors: {
-        'brand-red': '#C8102E',
-        'brand-red-light': '#F2C4CB',
-        'brand-red-dark': '#9E0B23',
+        'brand-purple': '#2C1A60',
+        'brand-purple-light': '#B4A4D0',
+        'brand-purple-dark': '#1D1045',
+        'brand-gold': '#E1C994',
         'brand-black': '#111111',
         'brand-black-light': '#333333',
         'brand-grey': '#6B6B6B',
@@ -66,8 +73,9 @@ export default {
         },
       },
       backgroundImage: {
-        'brand-gradient': 'linear-gradient(90deg, #C8102E 0%, #9E0B23 100%)',
-        'brand-gradient-soft': 'linear-gradient(90deg, #F2C4CB 0%, #C8102E 100%)',
+        'brand-gradient': 'linear-gradient(90deg, #2C1A60 0%, #1D1045 100%)',
+        'brand-gradient-soft': 'linear-gradient(90deg, #B4A4D0 0%, #2C1A60 100%)',
+        'brand-gradient-gold': 'linear-gradient(90deg, #E1C994 0%, #B4A4D0 100%)',
       },
       borderRadius: {
         sm: 'var(--radius-sm)',
@@ -81,10 +89,23 @@ export default {
         caption: ['Inter', 'sans-serif'],
         data: ['Inter', 'sans-serif'],
       },
-      spacing: { 18: '4.5rem', 72: '18rem', 96: '24rem', 144: '36rem' },
-      maxWidth: { measure: '70ch' },
-      transitionTimingFunction: { smooth: 'cubic-bezier(0.4, 0, 0.2, 1)' },
-      transitionDuration: { smooth: '250ms' },
+      spacing: {
+        18: '4.5rem',
+        72: '18rem',
+        96: '24rem',
+        144: '36rem',
+      },
+
+      maxWidth: {
+        measure: '70ch',
+      },
+
+      transitionTimingFunction: {
+        smooth: 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+      transitionDuration: {
+        smooth: '250ms',
+      },
       keyframes: {
         marquee: {
           '0%': { transform: 'translateX(0%)' },

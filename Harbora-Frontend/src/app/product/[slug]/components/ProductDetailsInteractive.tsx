@@ -518,7 +518,7 @@ const ProductDetailsInteractive = () => {
   if (isLoading) {
     return (
       <div className="mx-auto max-w-[1200px] px-4 py-8 sm:px-6">
-        <div className="text-center text-[#7A7A7A]">Loading product details...</div>
+        <div className="text-center text-[#6B6B6B]">Loading product details...</div>
       </div>
     );
   }
@@ -526,7 +526,7 @@ const ProductDetailsInteractive = () => {
   if (!product) {
     return (
       <div className="mx-auto max-w-[1200px] px-4 py-8 sm:px-6">
-        <div className="text-center text-[#7A7A7A]">Product not found</div>
+        <div className="text-center text-[#6B6B6B]">Product not found</div>
       </div>
     );
   }

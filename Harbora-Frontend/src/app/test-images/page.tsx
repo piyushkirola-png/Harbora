@@ -19,8 +19,8 @@ export default function TestImagesPage() {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      <h1 className="text-2xl font-bold mb-2 text-[#1A1A2E]">📸 Test Category Images</h1>
-      <p className="text-sm text-[#7A7A7A] mb-6">✅ = Image found, ❌ = Image missing</p>
+      <h1 className="text-2xl font-bold mb-2 text-[#2C1A60]">📸 Test Category Images</h1>
+      <p className="text-sm text-[#6B6B6B] mb-6">✅ = Image found, ❌ = Image missing</p>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
         {categories.map(cat => (
@@ -49,19 +49,19 @@ export default function TestImagesPage() {
                 }}
               />
             </div>
-            <p className="mt-2 text-sm font-medium text-[#1A1A2E]">{cat.name}</p>
-            <p className="text-[10px] text-[#7A7A7A]">{cat.file}</p>
+            <p className="mt-2 text-sm font-medium text-[#2C1A60]">{cat.name}</p>
+            <p className="text-[10px] text-[#6B6B6B]">{cat.file}</p>
           </div>
         ))}
       </div>
 
       {/* Check Public Folder */}
-      <div className="mt-8 p-4 bg-[#FFE8C2] border border-[#E63946] rounded-lg">
-        <h2 className="font-semibold text-[#1A1A2E] mb-2">📁 Images Should Be Here:</h2>
+      <div className="mt-8 p-4 bg-[#FFE8C2] border border-[#2C1A60] rounded-lg">
+        <h2 className="font-semibold text-[#2C1A60] mb-2">📁 Images Should Be Here:</h2>
         <code className="block bg-white px-3 py-2 rounded text-xs break-all">
           C:\Users\DELL\Desktop\frontend_frontend\public\assets\images\categories\
         </code>
-        <p className="text-sm text-[#7A7A7A] mt-2">
+        <p className="text-sm text-[#6B6B6B] mt-2">
           Files should be: candles.jpg, clocks.jpg, photo-frames.jpg, etc.
         </p>
       </div>
@@ -69,7 +69,7 @@ export default function TestImagesPage() {
       <div className="mt-6">
         <Link
           href="/"
-          className="inline-flex items-center gap-2 text-[#E63946] hover:text-[#D45A15] transition-colors"
+          className="inline-flex items-center gap-2 text-[#2C1A60] hover:text-[#1D1045] transition-colors"
         >
           ← Back to Home
         </Link>

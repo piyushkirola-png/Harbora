@@ -74,7 +74,7 @@ const faqCategories = [
       {
         question: 'How do I initiate a return?',
         answer:
-          'To initiate a return, contact us at info@silvexon.online with your order ID and reason for return. You will receive a Return Authorization (RA) number and further instructions.',
+          'To initiate a return, contact us at info@harbora.online with your order ID and reason for return. You will receive a Return Authorization (RA) number and further instructions.',
       },
       {
         question: 'How long does it take to receive a refund?',
@@ -111,7 +111,7 @@ const faqCategories = [
       {
         question: 'What is your bulk order policy?',
         answer:
-          'We offer special pricing for bulk orders. Please contact our team at contact@silvexon.online with your requirements and we will provide you with a quote.',
+          'We offer special pricing for bulk orders. Please contact our team at contact@harbora.online with your requirements and we will provide you with a quote.',
       },
     ],
   },
@@ -150,7 +150,7 @@ const faqCategories = [
       {
         question: 'How can I contact customer support?',
         answer:
-          'You can reach us via email at contact@silvexon.online or call us at +91 9205195112. Our support team is available Monday to Saturday, 10 AM to 7 PM (IST).',
+          'You can reach us via email at contact@harbora.online or call us at +91 9205195112. Our support team is available Monday to Saturday, 10 AM to 7 PM (IST).',
       },
       {
         question: 'Do you have a physical store?',
@@ -191,7 +191,7 @@ export default function FAQsPage() {
 
         {/* Page Header */}
         <div className="mb-8 text-center" data-aos="fade-up">
-          <h1 className="text-3xl md:text-4xl font-bold text-[#1A2A3A] mb-3">
+          <h1 className="text-3xl md:text-4xl font-bold text-[#111111] mb-3">
             Frequently Asked Questions
           </h1>
           <p className="text-[#6B7280] max-w-2xl mx-auto">
@@ -206,7 +206,7 @@ export default function FAQsPage() {
             <input
               type="text"
               placeholder="Search for answers..."
-              className="w-full px-4 py-3 pl-12 border border-gray-200 rounded-lg bg-white text-[#1A2A3A] placeholder:text-[#6B7280] focus:outline-none focus:ring-2 focus:ring-[#E63946]"
+              className="w-full px-4 py-3 pl-12 border border-gray-200 rounded-lg bg-white text-[#111111] placeholder:text-[#6B7280] focus:outline-none focus:ring-2 focus:ring-[#2C1A60]"
             />
             <Icon
               name="MagnifyingGlassIcon"
@@ -221,7 +221,7 @@ export default function FAQsPage() {
           {/* Sidebar - Categories */}
           <div className="lg:col-span-1">
             <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-4 sticky top-24">
-              <h3 className="font-semibold text-[#1A2A3A] mb-3 px-2">Categories</h3>
+              <h3 className="font-semibold text-[#111111] mb-3 px-2">Categories</h3>
               <ul className="space-y-1">
                 {faqCategories.map(category => (
                   <li key={category.id}>
@@ -230,11 +230,10 @@ export default function FAQsPage() {
                         setActiveCategory(category.id);
                         setOpenFaq(null);
                       }}
-                      className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg text-sm transition-smooth ${
-                        activeCategory === category.id
-                          ? 'bg-[#E63946] text-white'
-                          : 'text-[#6B7280] hover:bg-[#F5F5F7] hover:text-[#1A2A3A]'
-                      }`}
+                      className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg text-sm transition-smooth ${activeCategory === category.id
+                          ? 'bg-[#2C1A60] text-white'
+                          : 'text-[#6B7280] hover:bg-[#F5F5F7] hover:text-[#111111]'
+                        }`}
                     >
                       <Icon name={category.icon as any} size={18} />
                       <span>{category.name}</span>
@@ -253,11 +252,11 @@ export default function FAQsPage() {
             <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-6 md:p-8">
               {/* Category Title */}
               <div className="flex items-center gap-3 mb-6 pb-4 border-b border-gray-200">
-                <div className="p-2 bg-[#FFF4E5] rounded-lg">
-                  <Icon name={currentCategory?.icon as any} size={24} className="text-[#E63946]" />
+                <div className="p-2 bg-[#E1C994] rounded-lg">
+                  <Icon name={currentCategory?.icon as any} size={24} className="text-[#2C1A60]" />
                 </div>
                 <div>
-                  <h2 className="text-xl font-semibold text-[#1A2A3A]">{currentCategory?.name}</h2>
+                  <h2 className="text-xl font-semibold text-[#111111]">{currentCategory?.name}</h2>
                   <p className="text-sm text-[#6B7280]">{currentFaqs.length} questions</p>
                 </div>
               </div>
@@ -277,19 +276,17 @@ export default function FAQsPage() {
                         onClick={() => toggleFaq(faqKey)}
                         className="w-full flex items-center justify-between p-4 text-left hover:bg-[#F5F5F7] transition-smooth"
                       >
-                        <span className="font-medium text-[#1A2A3A] pr-8">{faq.question}</span>
+                        <span className="font-medium text-[#111111] pr-8">{faq.question}</span>
                         <Icon
                           name={isOpen ? 'ChevronUpIcon' : 'ChevronDownIcon'}
                           size={20}
-                          className={`flex-shrink-0 text-[#6B7280] transition-transform duration-300 ${
-                            isOpen ? 'text-[#E63946]' : ''
-                          }`}
+                          className={`flex-shrink-0 text-[#6B7280] transition-transform duration-300 ${isOpen ? 'text-[#2C1A60]' : ''
+                            }`}
                         />
                       </button>
                       <div
-                        className={`overflow-hidden transition-all duration-300 ${
-                          isOpen ? 'max-h-96' : 'max-h-0'
-                        }`}
+                        className={`overflow-hidden transition-all duration-300 ${isOpen ? 'max-h-96' : 'max-h-0'
+                          }`}
                       >
                         <div className="p-4 pt-0 text-[#374151] border-t border-gray-100">
                           {faq.answer}
@@ -305,22 +302,22 @@ export default function FAQsPage() {
                 <Icon
                   name="ChatBubbleLeftRightIcon"
                   size={28}
-                  className="mx-auto text-[#E63946] mb-3"
+                  className="mx-auto text-[#2C1A60] mb-3"
                 />
-                <h3 className="font-semibold text-[#1A2A3A] mb-2">Still Have Questions?</h3>
+                <h3 className="font-semibold text-[#111111] mb-2">Still Have Questions?</h3>
                 <p className="text-sm text-[#6B7280] mb-4">
                   Can't find what you're looking for? Our team is here to help.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <Link
                     href="/contact"
-                    className="px-6 py-2 bg-[#E63946] text-[#1A2A3A] text-sm font-medium rounded-lg hover:scale-[0.97] transition-smooth"
+                    className="px-6 py-2 bg-[#2C1A60] text-[#111111] text-sm font-medium rounded-lg hover:scale-[0.97] transition-smooth"
                   >
                     Contact Us
                   </Link>
                   <a
-                    href="mailto:contact@silvexon.online"
-                    className="px-6 py-2 border border-[#E63946] text-[#E63946] text-sm font-medium rounded-lg hover:bg-[#FFF4E5] transition-smooth"
+                    href="mailto:contact@harbora.online"
+                    className="px-6 py-2 border border-[#2C1A60] text-[#2C1A60] text-sm font-medium rounded-lg hover:bg-[#E1C994] transition-smooth"
                   >
                     Email Us
                   </a>

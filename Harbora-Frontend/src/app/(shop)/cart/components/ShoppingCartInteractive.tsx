@@ -290,14 +290,14 @@ export default function ShoppingCartInteractive() {
           <>
             <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
               <div>
-                <h1 className="font-heading text-3xl font-bold text-[#1A1A2E]">Shopping Cart</h1>
-                <p className="mt-1 text-[#7A7A7A]">
+                <h1 className="font-heading text-3xl font-bold text-[#2C1A60]">Shopping Cart</h1>
+                <p className="mt-1 text-[#6B6B6B]">
                   {totalItems} {totalItems === 1 ? 'item' : 'items'} in your cart
                 </p>
               </div>
               <button
                 onClick={() => setIsClearModalOpen(true)}
-                className="flex items-center gap-2 rounded-md border border-[#E8E4E0] px-4 py-2 text-sm font-medium text-[#1A1A2E] transition-smooth hover:bg-[#FEE2E2] hover:text-[#E74C3C]"
+                className="flex items-center gap-2 rounded-md border border-[#E5E5E5] px-4 py-2 text-sm font-medium text-[#2C1A60] transition-smooth hover:bg-[#FEE2E2] hover:text-[#9E0B23]"
               >
                 <Icon name="TrashIcon" size={18} />
                 Clear Cart

@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   description:
     'Discover premium fashion clothing, casual wear, ethnic wear, denim, and curated style essentials for men and women.',
   icons: {
-    icon: [{ url: '/assets/images/favicon.svg', type: 'image/x-icon' }],
-    shortcut: '/assets/images/favicon.svg',
-    apple: '/assets/images/favicon.svg',
+    icon: [{ url: '/assets/images/favicon.ico', type: 'image/x-icon' }],
+    shortcut: '/assets/images/favicon.ico',
+    apple: '/assets/images/favicon.ico',
   },
 };
 

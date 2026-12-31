@@ -115,21 +115,21 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
   if (isLoading) {
     return (
       <div className="flex justify-center py-8">
-        <Icon name="ArrowPathIcon" size={24} className="animate-spin text-[#317CA2]" />
+        <Icon name="ArrowPathIcon" size={24} className="animate-spin text-[#2C1A60]" />
       </div>
     );
   }
 
   return (
     <div>
-      <h3 className="mb-4 font-heading text-lg font-semibold text-[#1A2A3A]">Delivery Address</h3>
+      <h3 className="mb-4 font-heading text-lg font-semibold text-[#111111]">Delivery Address</h3>
 
       {addresses.length === 0 && !showNewAddressForm ? (
         <div className="text-center py-6">
           <p className="text-[#6B7280]">No saved addresses</p>
           <button
             onClick={() => setShowNewAddressForm(true)}
-            className="mt-3 text-sm font-medium text-[#317CA2] transition-colors hover:text-[#e85a7a]"
+            className="mt-3 text-sm font-medium text-[#2C1A60] transition-colors hover:text-[#e85a7a]"
           >
             + Add New Address
           </button>
@@ -141,32 +141,32 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
               key={address.id}
               className={`rounded-lg border-2 p-4 cursor-pointer transition-all duration-200 ${
                 selectedId === address.id
-                  ? 'border-[#317CA2] bg-[#D6E8F2]'
-                  : 'border-gray-200 hover:border-[#317CA2] hover:bg-[#FFF4E5]'
+                  ? 'border-[#2C1A60] bg-[#B4A4D0]'
+                  : 'border-gray-200 hover:border-[#2C1A60] hover:bg-[#E1C994]'
               }`}
               onClick={() => handleAddressSelect(address)}
             >
               <div className="flex items-start justify-between">
                 <div className="flex-1">
                   <div className="flex items-center gap-2">
-                    <p className="font-medium text-[#1A2A3A]">{address.name}</p>
+                    <p className="font-medium text-[#111111]">{address.name}</p>
                     {address.isDefault && (
-                      <span className="rounded-full bg-[#317CA2] px-2 py-0.5 text-xs text-white">
+                      <span className="rounded-full bg-[#2C1A60] px-2 py-0.5 text-xs text-white">
                         Default
                       </span>
                     )}
                   </div>
                   <p className="text-sm text-[#6B7280]">{address.phone}</p>
-                  <p className="text-sm text-[#1A2A3A]">
+                  <p className="text-sm text-[#111111]">
                     {address.addressLine1}
                     {address.addressLine2 && `, ${address.addressLine2}`}
                   </p>
-                  <p className="text-sm text-[#1A2A3A]">
+                  <p className="text-sm text-[#111111]">
                     {address.city}, {address.state} - {address.pincode}
                   </p>
                 </div>
                 {selectedId === address.id && (
-                  <Icon name="CheckCircleIcon" size={24} className="text-[#317CA2]" />
+                  <Icon name="CheckCircleIcon" size={24} className="text-[#2C1A60]" />
                 )}
               </div>
               {!address.isDefault && (
@@ -175,7 +175,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
                     e.stopPropagation();
                     handleSetDefault(address.id);
                   }}
-                  className="mt-2 text-xs text-[#6B7280] transition-colors hover:text-[#317CA2]"
+                  className="mt-2 text-xs text-[#6B7280] transition-colors hover:text-primary-foreground"
                 >
                   Set as Default
                 </button>
@@ -185,7 +185,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
 
           <button
             onClick={() => setShowNewAddressForm(true)}
-            className="flex w-full items-center justify-center gap-2 rounded-lg border-2 border-dashed border-gray-300 py-3 text-sm text-[#6B7280] transition-all hover:border-[#317CA2] hover:text-[#317CA2]"
+            className="flex w-full items-center justify-center gap-2 rounded-lg border-2 border-dashed border-gray-300 py-3 text-sm text-[#6B7280] transition-all hover:border-[#2C1A60] hover:text-primary-foreground"
           >
             <Icon name="PlusIcon" size={16} />
             Add New Address
@@ -196,7 +196,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
       {/* New Address Form */}
       {showNewAddressForm && (
         <div className="mt-4 rounded-lg border border-gray-200 p-4">
-          <h4 className="mb-3 font-medium text-[#1A2A3A]">Add New Address</h4>
+          <h4 className="mb-3 font-medium text-[#111111]">Add New Address</h4>
           <form onSubmit={handleAddAddress} className="space-y-3">
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               <input
@@ -204,7 +204,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
                 placeholder="Full Name"
                 value={newAddress.name}
                 onChange={e => setNewAddress({ ...newAddress, name: e.target.value })}
-                className="rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#317CA2] focus:outline-none focus:ring-1 focus:ring-[#317CA2]"
+                className="rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#2C1A60] focus:outline-none focus:ring-1 focus:ring-[#2C1A60]"
                 required
               />
               <input
@@ -212,7 +212,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
                 placeholder="Phone Number"
                 value={newAddress.phone}
                 onChange={e => setNewAddress({ ...newAddress, phone: e.target.value })}
-                className="rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#317CA2] focus:outline-none focus:ring-1 focus:ring-[#317CA2]"
+                className="rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#2C1A60] focus:outline-none focus:ring-1 focus:ring-[#2C1A60]"
                 required
               />
             </div>
@@ -221,7 +221,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
               placeholder="Address Line 1"
               value={newAddress.addressLine1}
               onChange={e => setNewAddress({ ...newAddress, addressLine1: e.target.value })}
-              className="w-full rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#317CA2] focus:outline-none focus:ring-1 focus:ring-[#317CA2]"
+              className="w-full rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#2C1A60] focus:outline-none focus:ring-1 focus:ring-[#2C1A60]"
               required
             />
             <input
@@ -229,7 +229,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
               placeholder="Address Line 2 (Optional)"
               value={newAddress.addressLine2}
               onChange={e => setNewAddress({ ...newAddress, addressLine2: e.target.value })}
-              className="w-full rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#317CA2] focus:outline-none focus:ring-1 focus:ring-[#317CA2]"
+              className="w-full rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#2C1A60] focus:outline-none focus:ring-1 focus:ring-[#2C1A60]"
             />
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
               <input
@@ -237,7 +237,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
                 placeholder="City"
                 value={newAddress.city}
                 onChange={e => setNewAddress({ ...newAddress, city: e.target.value })}
-                className="rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#317CA2] focus:outline-none focus:ring-1 focus:ring-[#317CA2]"
+                className="rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#2C1A60] focus:outline-none focus:ring-1 focus:ring-[#2C1A60]"
                 required
               />
               <input
@@ -245,7 +245,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
                 placeholder="State"
                 value={newAddress.state}
                 onChange={e => setNewAddress({ ...newAddress, state: e.target.value })}
-                className="rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#317CA2] focus:outline-none focus:ring-1 focus:ring-[#317CA2]"
+                className="rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#2C1A60] focus:outline-none focus:ring-1 focus:ring-[#2C1A60]"
                 required
               />
               <input
@@ -253,7 +253,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
                 placeholder="Pincode"
                 value={newAddress.pincode}
                 onChange={e => setNewAddress({ ...newAddress, pincode: e.target.value })}
-                className="rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#317CA2] focus:outline-none focus:ring-1 focus:ring-[#317CA2]"
+                className="rounded-md border border-gray-200 px-3 py-2 text-sm focus:border-[#2C1A60] focus:outline-none focus:ring-1 focus:ring-[#2C1A60]"
                 required
               />
             </div>
@@ -263,9 +263,9 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
                 id="isDefault"
                 checked={newAddress.isDefault}
                 onChange={e => setNewAddress({ ...newAddress, isDefault: e.target.checked })}
-                className="h-4 w-4 rounded border-gray-300 text-[#317CA2] focus:ring-[#317CA2]"
+                className="h-4 w-4 rounded border-gray-300 text-[#2C1A60] focus:ring-[#2C1A60]"
               />
-              <label htmlFor="isDefault" className="text-sm text-[#1A2A3A]">
+              <label htmlFor="isDefault" className="text-sm text-[#111111]">
                 Set as default address
               </label>
             </div>
@@ -273,7 +273,7 @@ const DeliveryAddressForm: React.FC<DeliveryAddressFormProps> = ({
               <button
                 type="submit"
                 disabled={isAdding}
-                className="rounded-md bg-[#317CA2] px-4 py-2 text-sm text-white transition-all hover:scale-[0.98] disabled:opacity-50"
+                className="rounded-md bg-[#2C1A60] px-4 py-2 text-sm text-white transition-all hover:scale-[0.98] disabled:opacity-50"
               >
                 {isAdding ? 'Adding...' : 'Add Address'}
               </button>
